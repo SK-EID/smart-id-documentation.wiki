@@ -5,6 +5,7 @@
 ## Smart-ID App v15
 Released: TBA
 
+* Fixed network error and crash during banklink registration with latest Chrome
 * Added “Confirm certificates” view;
 * Added better informing user of timelocking;
 * Added ID-card registering video link to needed pages;
