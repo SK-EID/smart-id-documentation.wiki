@@ -65,7 +65,7 @@ Released: TBA
 * General bug fixes, performance and usability improvements.
 
 ## Smart-ID Core Server v11.4
-Released: TBA
+Released: 13.03.2019
 
 Changes in [Relying Party Integration Guide documentation](https://github.com/SK-EID/smart-id-documentation/tree/documentation-11.4) ([diff](https://github.com/SK-EID/smart-id-documentation/compare/documentation-10.9...documentation-11.4))
 
