@@ -3,7 +3,7 @@
 # Release notes
 
 ## Smart-ID App v15
-Released: TBA
+Released: 25.03.2019
 
 * Fixed network error and crash during banklink registration with latest Chrome
 * Added “Confirm certificates” view;
