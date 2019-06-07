@@ -1,6 +1,6 @@
 Available examples:
 
-**NB! PHP client cannot be used to create digitally signed containers as there no library like DigiDoc4J exists for PHP.**
+**NB! This PHP client cannot be used to create digitally signed containers because PHP does not have a library like DigiDoc4J.**
 1. [Smart-ID PHP client - authentication](https://github.com/SK-EID/smart-id-php-client) 
 2. [Smart-ID PHP demo application - authentication](https://github.com/SK-EID/smart-id-php-demo)
 3. [Smart-ID JAVA client](https://github.com/SK-EID/smart-id-java-client)
