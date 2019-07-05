@@ -2,6 +2,31 @@
 
 # Release notes
 
+## Smart-ID App v16
+Released: 25.06.2019
+
+* Added OTP flow with error handling to MID registration;
+* Added "How to use Smart-ID" interactive tutorial to help menu for registered accounts;
+* Added RP request cancelling for multi-accounts;
+* Added scrolling indicator for terms view;
+* Terms and Conditions are now acceptable only after scrolled to bottom;
+* Help menu e-mail now redirects to smart-id.com form with prefilled country and language;
+* Removed contact phone number from MID flow, now using MID number instead;
+* Improved account not ready for usage view;
+* Rooted info in menu now includes a link to FAQ article;
+* After unlocking the screen user gets renewed registration token;
+* When push arrives, fullscreen intent is used instead of starting activity on Android Q (Android);
+* Check and show new transaction after previous transaction is handled (confirmed, cancelled or times out) (Android);
+* Improved "Transaction expired" error message to cover both "in progress" and "expired” (Android);
+* Added ID-card video link handler (iOS);
+* Help menu can now be opened and closed by sliding from the right edge (iOS);
+* Fixed transaction not shown when getTransaction request times out (iOS);
+* Fixed upgrade required error not shown when using ID-card or bank office to register (iOS);
+* Added ID-card registering video to registration page (portal);
+* Added Edge link to missing ID-card plugin error page (portal);
+* Show QSCD status in self-service portal;
+* General bug fixes, performance and usability improvements.
+
 ## Smart-ID App v15
 Released: 25.03.2019
 
