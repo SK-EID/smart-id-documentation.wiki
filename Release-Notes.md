@@ -2,6 +2,14 @@
 
 # Release notes
 
+## Smart-ID App v16.5
+Released: TBA
+* Fixed ios 9 registering crash with banklink 
+* Set ios 9 as minimum with app 16.5 
+* Fixed blank page on launching LV-DNB and Medicinos bank view with ios
+* Support NQ issuance in bank office
+
+
 ## Smart-ID App v16
 Released: 25.06.2019
 
