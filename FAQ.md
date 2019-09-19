@@ -27,12 +27,12 @@ Detailed info is at [Certificate and OCSP Profile for Smart-ID](https://www.sk.e
 
 ## Error handling
 ### How to handle error 471 (No suitable account of requested type found, but user has some other accounts)?
-User is having Smart-ID Basic account which can only be used in Swedbank's and SEB's internet bank.
+User is having Smart-ID Basic account which has limited access: it can be used for online banking, but user won’t be able to log in to other e-services, sign documents etc.
 
 Following message should be displayed:
 
-> You are using a Smart-ID Basic account which can only be used in Swedbank's and SEB's internet bank.
-> Please upgrade your Smart-ID account. You should create a new account electornically using your ID-card or by visiting Swedbanks' or SEB's bank office. 
+> You are using a Smart-ID Basic account. This account has limited access: you can use it for online banking, but won’t be able to log in to other e-services, sign documents etc
+> Please upgrade your Smart-ID account. You should create a new account electronically using your ID-card, Mobile-ID (in Lithuania) or by visiting bank office. List of supported banks https://www.smart-id.com/help/faq/registering/registration-methods-for-smart-id. 
 
 > See Smart-ID FAQ for more information. 
 > https://www.smart-id.com/help/faq/ 
