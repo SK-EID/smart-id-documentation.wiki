@@ -31,7 +31,7 @@ User is having Smart-ID Basic account which has limited access: it can be used f
 
 Following message should be displayed:
 
-> You are using a Smart-ID Basic account. This account has limited access: you can use it for online banking, but won’t be able to log in to other e-services, sign documents etc
+> You are using a Smart-ID Basic account. This account has limited access: you can use it for online banking, but won’t be able to log in to other e-services, sign documents etc.
 > Please upgrade your Smart-ID account. You should create a new account electronically using your ID-card, Mobile-ID (in Lithuania) or by visiting bank office.  
 
 > See Smart-ID FAQ for more information. 
