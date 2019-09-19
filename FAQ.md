@@ -23,7 +23,7 @@ Yes and no. You cannot call the Smart-ID app directly from some other applicatio
 Still we have in our 2018 Q4 roadmap some developments that will make app-2-app integration smoother (especially in iOS platform).
 
 ### What information contains the Smart-ID certificate?
-Detailed info is at [Certificate and OCSP Profile for Smart-ID](https://www.sk.ee/upload/files/SK-CPR-SMART-ID-EN-v4_1-20181024.pdf)
+Detailed info is at document Certificate and OCSP Profile for Smart-ID available at https://www.sk.ee/en/repository/profiles/
 
 ## Error handling
 ### How to handle error 471 (No suitable account of requested type found, but user has some other accounts)?
