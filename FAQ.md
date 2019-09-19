@@ -32,13 +32,13 @@ User is having Smart-ID Basic account which has limited access: it can be used f
 Following message should be displayed:
 
 > You are using a Smart-ID Basic account. This account has limited access: you can use it for online banking, but won’t be able to log in to other e-services, sign documents etc
-> Please upgrade your Smart-ID account. You should create a new account electronically using your ID-card, Mobile-ID (in Lithuania) or by visiting bank office. List of supported banks https://www.smart-id.com/help/faq/registering/registration-methods-for-smart-id. 
+> Please upgrade your Smart-ID account. You should create a new account electronically using your ID-card, Mobile-ID (in Lithuania) or by visiting bank office.  
 
 > See Smart-ID FAQ for more information. 
 > https://www.smart-id.com/help/faq/ 
 
 > Different registration methods: 
-> https://www.smart-id.com/help/faq/#registering-585 (ENG) 
+> https://www.smart-id.com/help/faq/registering/registration-methods-for-smart-id 
 
 > Requirements for ID-card registration: 
 > https://www.smart-id.com/help/faq/#requirements-for-id-card-registration-1509 (ENG) 
