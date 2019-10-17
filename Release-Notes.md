@@ -2,6 +2,10 @@
 
 # Release notes
 
+## Smart-ID App v16.6
+Released: 17.10.2019
+* Fixed scroll issue during registering with chrome v78 installed on Android
+
 ## Smart-ID App v16.5
 Released: 22.08.2019
 * Fixed ios 9 registering crash with banklink 
