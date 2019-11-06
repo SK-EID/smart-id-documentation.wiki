@@ -2,6 +2,19 @@
 
 # Release notes
 
+## Smart-ID App v17.8
+Released: 06.11.2019
+* Use bold font in three control code view;
+* Updated dependencies & libraries to newest versions;
+* Reduced wait time for app landing animation;
+* Support for IDC scheme on registering;
+* New ways to limit rooted devices;
+* Fixed firebase related crash (Android);
+* Fixed pin pad sounds not being played (iOS);
+* Fixed launch screen background image pattern (iOS);
+* General bug fixes, performance and usability improvements.
+
+
 ## Smart-ID App v16.6
 Released: 17.10.2019
 * Fixed scroll issue during registering with chrome v78 installed on Android
