@@ -20,7 +20,7 @@ For making automated integration testing easier there are Smart-ID auto-responde
 
 ### Is the app-2-app integration available?
 Yes and no. You cannot call the Smart-ID app directly from some other application. You have to do the server side integration in a way that your app is calling your server and your server is making RP API call to the Smart-ID platform. The reason for that is our security and business model.
-Still we have in our 2018 Q4 roadmap some developments that will make app-2-app integration smoother (especially in iOS platform).
+Still we have in our 2020 roadmap some developments that will make app-2-app integration smoother (especially in iOS platform).
 
 ### What information contains the Smart-ID certificate?
 Detailed info is at document Certificate and OCSP Profile for Smart-ID available at https://www.sk.ee/en/repository/profiles/
