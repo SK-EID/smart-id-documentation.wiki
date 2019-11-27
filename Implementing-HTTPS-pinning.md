@@ -26,7 +26,7 @@ The requirement **is not to trust** anyone by default but explicitly add the tru
 This can be achieved with Java keystores but changing the settings for Java can affect
 other parts of the same application. 
 
-### Using Smart-ID-Java-Client v 1.5
+### Using Smart-ID-Java-Client
  
 Version 1.5 of Smart-ID-Java-Client has simplified achieving the same goal with the Java code. It is strongly recommended to upgrade to version 1.5 if you’re using the older ones. 
 Using smart-id-java-client one can comply with the requirement without importing anything directly to Java.
