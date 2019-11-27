@@ -9,6 +9,8 @@ Smart-ID API endpoint (https://rp-api.smart-id.com/v1/) presents a SSL certifica
 NB! The issuer of the new certificate will be DigiCert SHA2 Secure Server CA.
 The new SSL certificate can be downloaded at SK ID Solutions Repository: [DER](https://www.sk.ee/upload/files/rp-api_smart-id_com_2019.DER.crt), [PEM](https://www.sk.ee/upload/files/rp-api_smart-id_com_2019.PEM.crt)
 
+Anyone using Java technology needs to update their system for the integration to keep working after that date.
+
 ***
 
 
