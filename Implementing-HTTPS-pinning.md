@@ -11,6 +11,7 @@ The new SSL certificate can be downloaded at SK ID Solutions Repository: [DER](h
 
 Anyone using Java technology needs to update their system for the integration to keep working after that date.
 
+Change doesn't affect e-services using Smart-ID-PHP-client. 
 ***
 
 
