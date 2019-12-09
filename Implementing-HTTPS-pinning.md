@@ -1,23 +1,9 @@
 Anyone who is using Smart-ID API needs to make sure that the connection endpoint is authentic and that the connection is secure. This is required to prevent MITM attacks for the authentication and signature protocols. This requirement is described in detail also here:
 https://github.com/SK-EID/smart-id-documentation#35-api-endpoint-authentication
 
-### Systems running on Java
+### Smart-ID-Java-Client
  
-The quickest fix is to import a new Smart-ID RP API SSL certificate into Java keystore. 
-
-If your system is currently talking to Smart-ID API endpoint, then the currently used SSL certificate is imported to Java otherwise Java wouldn't trust this system and would refuse to send any requests to it.
-The new certificate needs to be imported using a keytool.
-
-#### Notes about quick fix
- 
-By default Java (like web browsers) trust a lot of different certificates (like google.com for example).
-The requirement **is not to trust** anyone by default but explicitly add the trusted certificates one by one.
-This can be achieved with Java keystores but changing the settings for Java can affect
-other parts of the same application. 
-
-### Using Smart-ID-Java-Client
- 
-Version 1.5 of Smart-ID-Java-Client has simplified achieving the same goal with the Java code. It is strongly recommended to upgrade to version 1.5 if you’re using the older ones. 
+Version 1.5 of Smart-ID-Java-Client has simplified achieving the goal with the Java code. It is strongly recommended to upgrade to version 1.5 if you’re using the older ones. 
 Using smart-id-java-client one can comply with the requirement without importing anything directly to Java.
 But it requires changes in the code.
  
@@ -42,7 +28,7 @@ One has to keep in mind that using packaged certificates means one has to Smart-
 Release notes for version 1.5:
 https://github.com/SK-EID/smart-id-java-client/blob/master/CHANGELOG.md#15---2019-11-12
 
-### Using Smart-ID-PHP-client
+### Smart-ID-PHP-client
 
 Same functionality as Smart-ID-Java-Client is available with the new smart-id-php-client. 
 
