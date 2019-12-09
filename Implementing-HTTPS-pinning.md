@@ -1,20 +1,6 @@
 Anyone who is using Smart-ID API needs to make sure that the connection endpoint is authentic and that the connection is secure. This is required to prevent MITM attacks for the authentication and signature protocols. This requirement is described in detail also here:
 https://github.com/SK-EID/smart-id-documentation#35-api-endpoint-authentication
 
-
-***
-
-Smart-ID API endpoint (https://rp-api.smart-id.com/v1/) presents a SSL certificate that will be switched to a new one on 4th of December 2019 at 15:30 Estonian time.
-
-NB! The issuer of the new certificate will be DigiCert SHA2 Secure Server CA.
-The new SSL certificate can be downloaded at SK ID Solutions Repository: [DER](https://www.sk.ee/upload/files/rp-api_smart-id_com_2019.DER.crt), [PEM](https://www.sk.ee/upload/files/rp-api_smart-id_com_2019.PEM.crt)
-
-Anyone using Java technology needs to update their system for the integration to keep working after that date.
-
-Change doesn't affect e-services using Smart-ID-PHP-client. 
-***
-
-
 ### Systems running on Java
  
 The quickest fix is to import a new Smart-ID RP API SSL certificate into Java keystore. 
