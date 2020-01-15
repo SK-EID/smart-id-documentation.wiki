@@ -2,6 +2,14 @@
 
 # Release notes
 
+## Smart-ID App v18.2
+Released: 15.01.2020
+* Introducing expiring Smart-ID account renewal to make easier continue using Smart-ID;
+* Improved support for transaction notifications on Android 10 ;
+* Fixed dark mode hiding "Back to app" arrow on iOS 13.
+* iOS version 11 now minimum required for installation
+* General bug fixes, performance and usability improvements.
+
 ## Smart-ID App v17.8
 Released: 06.11.2019
 * Use bold font in three control code view;
