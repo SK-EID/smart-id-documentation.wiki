@@ -2,6 +2,15 @@
 
 # Release notes
 
+## Smart-ID App v18.3
+Released: 05.02.2020
+* Fixed transactions not opening during account renewal with banklink on Android devices;
+* Account renewal button is now displayed in app menu for only Smart-ID Basic accounts;
+* Smart-ID expiry date is now visible on Smart-ID app home screen;
+* Improved Smart-ID expiry dialog and fixed "Learn more" button not opening non-english FAQ links for more info;
+* Implemented workaround for OTP autofill during Mobile-ID registration causing app to crash on iOS devices;
+* General bug fixes, performance and usability improvements.
+
 ## Smart-ID App v18.2
 Released: 15.01.2020
 * Introducing expiring Smart-ID account renewal to make easier continue using Smart-ID;
