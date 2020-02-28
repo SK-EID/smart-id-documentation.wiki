@@ -2,6 +2,15 @@
 
 # Release notes
 
+## Smart-ID App v18.4
+Released: 28.02.2020
+* Added biometric identification tutorial videos based on app language;
+* Improved "Account deleted" error message with info about expiry;
+* Improved error message when cancelling transaction from app;
+* Improved biometric identification related error handling, added new error messages;
+* Unified support email structure;
+* General bug fixes, performance and usability improvements.
+
 ## Smart-ID App v18.3
 Released: 05.02.2020
 * Fixed transactions not opening during account renewal with banklink on Android devices;
