@@ -1,7 +1,11 @@
-# Sales (in English)
+# Sales
 Ask for an offer or for more information  
 e-mail: sales@smart-id.com  
-phone: +372 610 1885
+phone:<br />
++372 610 1885 (Estonian)<br />
++371 2612 7964 (Latvian)<br />
++370 5 245 6897 (Lithuanian)<br />
+
 # Support (in English)
 In case of technical questions or errors <br />
 e-mail: support@smart-id.com <br />
