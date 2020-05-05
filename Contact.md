@@ -6,7 +6,9 @@ phone: +372 610 1885
 In case of technical questions or errors <br />
 e-mail: support@smart-id.com <br />
 phone: +372 610 1884 <br />
+<br />
 _If you have problems with transactions and receive an error, please include:_
 * _date and time of the transaction,_
 * _personal code used,_
+* _your external IP,_
 * _environment (production, demo)._
