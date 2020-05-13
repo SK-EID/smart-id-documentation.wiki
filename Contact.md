@@ -9,7 +9,7 @@ phone:<br />
 # Support (in English)
 In case of technical questions or errors <br />
 e-mail: support@smart-id.com <br />
-phone: +372 610 1884 <br />
+phone: +372 610 1888 <br />
 <br />
 _If you have problems with transactions and receive an error, please include:_
 * _date and time of the transaction,_
