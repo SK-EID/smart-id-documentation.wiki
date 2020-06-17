@@ -2,6 +2,36 @@
 
 # Release notes
 
+## Smart-ID App v19.3
+Released: 29.05.2020
+* Added country calling code select for contact phone field;
+* Added possibility to allow re-sending OTP during ABIV contact data registration;
+* Added more info to delete account view, user will need to type “OK” now to confirm deletion;
+* Improved app landing view. “Existing users” now can see better info about needing to register a new Smart-ID account.
+* Improved home view behavior when account is not active;
+* Improved e-mail validation;
+* Improved missing push token handling in home view;
+* Show error message with timer when document is locked during ABIV registration;
+* Show error message when ABIV document is permanently locked;
+* Show error message when ABIV fails due to missing account;
+* Show error message when ABIV OTP fails;
+* Show technical error code from lib;
+* Show error with FAQ link for minors registering with ABIV;
+* Show technical error code from service library on error views;
+* Updated dependencies & libraries;
+* Use separate ID-card video URL for LV and new ABIV video URLs for LV & LT languages;
+* Do not allow to renew when identities of old and new account do not match;
+* During account renewal: always show bank option, use ABIV button style based on device support;
+* Request extra permissions during tutorial and after transaction to automatically open app with Android 10+ (Android);
+* Use correct audio signal type when notification sound playing media (Android);
+* Improved vision impair accessibility in transaction view (Android).
+* Close app when pin lock timer runs out (Android);
+* Prevent double transactions when push and polling both give same transaction during ABIV signing (Android);
+* Implemented FCM error dialog (Android);
+* Added description text after signing transaction has completed and add close button to transaction view (iOS);
+* Improved too small tutorial video during ABIV registration (iOS);
+* General bug fixes, performance and usability improvements.
+
 ## Smart-ID App v18.4
 Released: 28.02.2020
 * Added biometric identification tutorial videos based on app language;
