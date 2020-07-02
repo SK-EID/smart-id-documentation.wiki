@@ -2,6 +2,10 @@
 
 # Release notes
 
+## Smart-ID App v19.4
+Released: 25.06.2020
+* Improve ABIV contact data registration error handling (Android);
+
 ## Smart-ID App v19.3
 Released: 29.05.2020
 * Added country calling code select for contact phone field;
