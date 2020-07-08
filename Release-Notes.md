@@ -3,6 +3,11 @@
 # Release notes
 
 ## Smart-ID App v19.4
+Released: 06.07.2020
+
+* Registering new account on Android is now possible with minimum Android 4.4
+
+## Smart-ID App v19.4
 Released: 25.06.2020
 * Improve ABIV contact data registration error handling (Android);
 
