@@ -47,7 +47,6 @@ DEMO relyingPartyUUID has no access to Smart-ID Basic accounts. If you would lik
 
 |  EndResult | Country | national-identity-number | certificateLevel | Document Number |
 |---|---|---|---|---|
-| OK | EE | 10101010005  | QUALIFIED | PNOEE-10101010005-Z1B2-Q |
 | OK | LV | 010101-10006 | QUALIFIED | PNOLV-010101-10006-SGT7-Q |
 | OK | LV | 020101-10000 | ADVANCED | PNOLV-020101-10000-96R2-NQ |
 | OK | LT | 10101010005  | QUALIFIED | PNOLT-10101010005-Z52N-Q |
