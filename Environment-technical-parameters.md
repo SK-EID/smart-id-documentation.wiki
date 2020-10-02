@@ -31,6 +31,7 @@
 |  relyingPartyName | DEMO |
 
 Smart-ID login buttons. Free to use! [Download](https://github.com/SK-EID/smart-id-documentation/raw/master/files/Smart-ID_login.zip)  
+[Demo TLS Certificate - changed 02.10.2020](https://github.com/SK-EID/smart-id-documentation/raw/master/files/sid_demo_sk_ee_2020.crt)
 
 ## Smart-ID Basic (ADVANCED) level accounts
 
