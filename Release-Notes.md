@@ -2,6 +2,65 @@
 
 # Release notes
 
+## Smart-ID App v20.6
+Released: TBA
+
+* Added error view for geo-restriction;
+* Added security quiz link to help menu;
+* Added security-quiz and portal buttons to "How to use Smart-ID” tutorial;
+* Added “Upgrade Smart-ID” dialog for NQ accounts;
+* Added MID registering instructions before terms like ABIV;
+* Added ABIV OAuth support, allowing to enable/disable it via build parameters;
+* Added hint to go to self-service portal for account delete if deletion by typing ok fails;
+* Account is now deleted after personal data mismatch error during ID-card registration;
+* Multi-account confirm dialog buttons now stack and are more prominent on larger screens than h530dp;
+* Feedback is now displayed via hardware & OS checks if ABIV registration is possible;
+* Updated dependencies & (third-party) libraries, including ReadID to newest versions;
+* Changed privacy URL to skidsolutions.eu;
+* Send MRZ data to ReadID backend;
+* Improved logging:
+* Log ABIV API errors to portal;
+* Enable hybrid to log errors to portal;
+* Added more info to manual push logging;
+* Log source for push related errors (Android);
+* Log REGISTRATION_ABANDONED_EARLY event (Android);
+* Log stack trace along with PUSH_TOKEN_EXCEPTION in Dev/Demo (Android);
+* Log more app error codes and unexpected app exit reasons to portal (Android);
+* Log isPlayServiceAvailable along with GET_PENDING_OPERATION_MANUAL event (Android);
+* Disabled chatty so log lines would not be removed (Android);
+* Improved error handling:
+* Added new App error code APP_DOC_SCAN_NFC_ERROR (ignored in UI);
+* Improved error handling of transaction signing during ABIV registration;
+* Added ReadID NFC_ERROR handling and new error code APP_DOC_SCAN_NFC_ERROR (most likely a tag lost) (Android);
+* Improved SafetyNet error handling on app side (Android);
+* Added Dexguard support (Android);
+* Added string encryption to sensitive configuration fields in Buildconfig (Android);
+* Added timeout of 60s to signature waiting loader, navigating to main screen after timeout (Android);
+* Implemented POC for display text focus (Android);
+* Improved transaction handling during (ABIV) registration so app is not closed and registration would not be terminated (Android);
+* Renewal notification is now displayed in demo as well (Android);
+* Removed Android 4 support (Android);
+* Use server configuration whether to capture MRZ session (Android);
+* Fixed issue where "Renew Smart-ID" in transaction view opens home view (Android);
+* Fixed error activity countdown timer to resume countdown on reopening app (Android);
+* Added “Allow once” button to “Screen is being captured" error view (iOS);
+* Added pending transaction notification badge on smart-id app icon (iOS);
+* Send length what lib returns for wrong pin length (iOS);
+* Improved iOS app handling of service down (iOS);
+* Vision Impair Analysis when registering (ABIV case) (iOS);
+* Loader is now displayed when opening app from push notification (iOS);
+* Changed account expire notification configuration for dev release and dev2 apps (iOS);
+* Replaced WKWebViewJavascriptBridge library with custom implementation (iOS);
+* Removed “Close” button from transaction completed view in app after authentication transaction (iOS);
+* Removed ATS exception for ibstest.medbank.lt (iOS);
+* Fixed T&C section scrolling not working on iOS 14 (iOS);
+* Fixed ABIV document locked time not being shown (iOS);
+* Fixed Smart-ID not working in landscape mode anymore on iPad (iPadOS);
+* Fixed app crashing on iOS versions below 12.2 when bitcode is enabled (iOS);
+* Fixed pin-pad being shown before control code selection, causing user to select wrong code (iOS);
+* Fixed previous create account polling not being cancelled when registration code is renewed and polling is started again in ID-card registration (iOS);
+* General bug fixes, performance and usability improvements.
+
 ## Smart-ID App v19.4
 Released: 06.07.2020
 
