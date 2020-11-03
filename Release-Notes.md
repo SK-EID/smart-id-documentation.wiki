@@ -3,7 +3,7 @@
 # Release notes
 
 ## Smart-ID App v20.6
-Released: TBA
+Released: 03.11.2020
 
 * Added error view for geo-restriction;
 * Added security quiz link to help menu;
