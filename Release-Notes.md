@@ -2,6 +2,12 @@
 
 # Release notes
 
+## Smart-ID App v20.8
+Released: TBA
+
+* Moved Basic account upgrade button from home screen to menu;
+* Changed Basic account upgrade button text and visual;
+
 ## Smart-ID App v20.6
 Released: 03.11.2020
 
@@ -19,10 +25,10 @@ Released: 03.11.2020
 * Changed privacy URL to skidsolutions.eu;
 * Improved logging;
 * Improved error handling:
-* Added new App error code APP_DOC_SCAN_NFC_ERROR;
-* Improved error handling of transaction signing during ABIV registration;
-* Added ReadID NFC_ERROR handling and new error code APP_DOC_SCAN_NFC_ERROR (Android);
-* Improved SafetyNet error handling on app side (Android);
+  * Added new App error code APP_DOC_SCAN_NFC_ERROR;
+  * Improved error handling of transaction signing during ABIV registration;
+  * Added ReadID NFC_ERROR handling and new error code APP_DOC_SCAN_NFC_ERROR (Android);
+  * Improved SafetyNet error handling on app side (Android);
 * Added timeout of 60s to signature waiting loader, navigating to main screen after timeout (Android);
 * Implemented display text focus;
 * Improved transaction handling during (ABIV) registration so app is not closed and registration would not be terminated (Android);
