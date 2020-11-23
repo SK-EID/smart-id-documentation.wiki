@@ -3,7 +3,7 @@
 # Release notes
 
 ## Smart-ID App v20.8
-Released: TBA
+Released: 23.11.2020
 
 * Moved Basic account upgrade button from home screen to menu;
 * Changed Basic account upgrade button text and visual;
