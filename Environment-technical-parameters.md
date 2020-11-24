@@ -12,7 +12,8 @@
 
 |  Parameter | Value  |
 |---|---|
-|  base URL | https://rp-api.smart-id.com/v1/ |
+|  base URL v1 | https://rp-api.smart-id.com/v1/ |
+|  base URL v2 | https://rp-api.smart-id.com/v2/ |
 
 
 * Add Smart-ID to your e-service! [Order now!](https://sk.ee/en/services/smart-id/)  
@@ -26,7 +27,8 @@
 
 |  Parameter | Value  |
 |---|---|
-|  base URL | https://sid.demo.sk.ee/smart-id-rp/v1/ |
+|  base URL v1 | https://sid.demo.sk.ee/smart-id-rp/v1/ |
+|  base URL v2 | https://sid.demo.sk.ee/smart-id-rp/v2/ |
 |  relyingPartyUUID | 00000000-0000-0000-0000-000000000000 |
 |  relyingPartyName | DEMO |
 
