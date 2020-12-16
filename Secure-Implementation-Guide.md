@@ -10,6 +10,8 @@
 -   [Security measures for RPs](#security-measures-for-rps)
     -   [Effectiveness of proposed security
         measures](#effectiveness-of-proposed-security-measures)
+    -   [Defence: implement ID-card authentication
+        securely](#defence-implement-id-card-authentication-securely)
     -   [Defence: use distinguishing and well-known `serviceName` and
         `displayText`](#defence-use-distinguishing-and-well-known-servicename-and-displaytext)
     -   [Defence: ask users to select correct verification code with
@@ -35,7 +37,7 @@
 
 # Introduction
 
-Although Smart-ID and Mobile-ID are both secure technologies for
+Although ID-card, Mobile-ID and Smart-ID are all secure technologies for
 authentication and digital signing, e-service providers (Relying
 Parties, RPs) need to consider potential risks, which are associated
 with digital authentication solutions. It is important that RPs
@@ -45,7 +47,7 @@ example, there might be a malicious phishing website controlled by
 attacker between user\'s browser and the RP\'s website.
 
 This document lists attacks that can be launched against RP\'s website
-or RP\'s app, when the RP is using Mobile-ID or Smart-ID for
+or RP\'s app, when the RP is using ID-card, Mobile-ID or Smart-ID for
 authentication and digital signatures. Both user interface options
 (browser and app) are considered and when it is not specifically stated,
 attacks and proposed countermeasures are relevant for both cases.
@@ -103,7 +105,7 @@ most devastating impact on their business and therefore, which
 countermeasures should be deployed first.
 
 Attacks are described in a generic way and don\'t differentiate between
-browser, app, Smart-ID and Mobile-ID.
+browser, app, ID-cards, Mobile-ID and Smart-ID.
 
 ## User mistakes
 
@@ -297,21 +299,21 @@ following information:
     that apply only in certain situations.
 
 3.  Information whether the security measure can be applied in case of
-    Mobile-ID and/or Smart-ID integration. A few of the security
-    measures cannot be applied in case the Mobile-ID.
+    ID-card, Mobile-ID and/or Smart-ID integration.
 
-| Security measure                     | Mandatory for all RPs | Applicable with websites | Applicable with mobile apps | Applicable with Smart-ID | Applicable with Mobile-ID |
-|:-------------------------------------|:----------------------|:-------------------------|:----------------------------|:-------------------------|:--------------------------|
-| good `serviceName` and `displayText` | MUST                  | yes                      | yes                         | yes                      | yes                       |
-| select correct VC                    | SHOULD                | yes                      | yes                         | yes                      | no                        |
-| display last authentication details  | SHOULD                | yes                      | yes                         | yes                      | yes                       |
-| display history of operations        | SHOULD                | yes                      | yes                         | yes                      | yes                       |
-| include details in displayText       | MUST                  | yes                      | yes                         | yes                      | no                        |
-| ask for non-public id                | SHOULD                | yes                      | yes                         | yes                      | yes                       |
-| track trusted browsers               | SHOULD                | yes                      | no                          | yes                      | yes                       |
-| track suspicious IP-addresses        | SHOULD                | yes                      | yes                         | yes                      | yes                       |
-| monitor e-service usage              | MUST                  | yes                      | yes                         | yes                      | yes                       |
-| respond to incidents                 | MUST                  | yes                      | yes                         | yes                      | yes                       |
+| Security measure                     | Mandatory | Applicable <br/> with websites | Applicable <br/> with mobile apps | Applicable <br/> with Smart-ID | Applicable <br/> with Mobile-ID | Applicable <br/> with ID-card |
+|:-------------------------------------|:----------|:-------------------------------|:----------------------------------|:-------------------------------|:--------------------------------|:------------------------------|
+| secure TLS-CCA                       | SHOULD    | yes                            | no                                | no                             | no                              | yes                           |
+| good `serviceName` and `displayText` | MUST      | yes                            | yes                               | yes                            | yes                             | no                            |
+| select correct VC                    | SHOULD    | yes                            | yes                               | yes                            | no                              | no                            |
+| display last authentication details  | SHOULD    | yes                            | yes                               | yes                            | yes                             | yes                           |
+| display history of operations        | SHOULD    | yes                            | yes                               | yes                            | yes                             | yes                           |
+| include details in displayText       | MUST      | yes                            | yes                               | yes                            | no                              | no                            |
+| ask for non-public id                | SHOULD    | yes                            | yes                               | yes                            | yes                             | no                            |
+| track trusted browsers               | SHOULD    | yes                            | no                                | yes                            | yes                             | no                            |
+| track suspicious IP-addresses        | SHOULD    | yes                            | yes                               | yes                            | yes                             | yes                           |
+| monitor e-service usage              | MUST      | yes                            | yes                               | yes                            | yes                             | yes                           |
+| respond to incidents                 | MUST      | yes                            | yes                               | yes                            | yes                             | yes                           |
 
 ### Mitigation of threats
 
@@ -328,6 +330,7 @@ described threats.
 
 | Security measure                     | Login by mistake | User annoyance | DOS against RP | User data mining | Phishing with proxy website | Social engineering over the phone |
 |:-------------------------------------|:-----------------|:---------------|:---------------|:-----------------|:----------------------------|:----------------------------------|
+| secure TLS-CCA                       | no               | no             | no             | no               | some                        | no                                |
 | good `serviceName` and `displayText` | yes              | no             | no             | no               | some                        | some                              |
 | select correct VC                    | yes              | no             | no             | no               | no                          | no                                |
 | display last authentication details  | some             | no             | no             | no               | some                        | some                              |
@@ -338,6 +341,214 @@ described threats.
 | track suspicious IP-addresses        | some             | some           | some           | some             | some                        | no                                |
 | monitor e-service usage              | no               | some           | some           | some             | some                        | some                              |
 | respond to incidents                 | yes              | yes            | yes            | yes              | yes                         | yes                               |
+
+## Defence: implement ID-card authentication securely
+
+If RP uses [TLS Client Certificate
+Authentication](https://en.wikipedia.org/wiki/Transport_Layer_Security#Client-authenticated_TLS_handshake)
+(TLS-CCA) with smart-cards, issued by Estonian government as identity
+cards, it is important to implement the authentication securely.
+
+RP must implement the following checks and controls.
+
+<!-- ### Use secure algorithms
+
+```apache
+SSLVerifyClient require
+SSLVerifyDepth 2
+```
+
+Can we recommend ciphersuite?  -->
+<!-- ### Use conservative timeout for completing TLS handshake
+
+This requires an attacker to use automated tools and raises a bar.
+
+```apache
+LoadModule reqtimeout_module libexec/apache2/mod_reqtimeout.so
+RequestReadTimeout handshake=30 header=10 body=30
+``` -->
+
+### Explicitly trust and reject CA certificates
+
+Using simple means just to include a number of CA certificates in the
+TLS server configuation is not enough. SK ID Solutions uses many CAs and
+TLS server needs information about them all in order to build trust
+chains. However, not all of the CAs are used to issue ID-card
+certificates and this information needs to be manually added. It is
+important to explicitly specify, which CA-s are trusted to issue the
+certificates for the CCA authentication and which CAs are not trusted to
+do that.
+
+For example the OpenSSL utility can be used for that:
+
+``` bash
+cd /path/to/trusted_certificates_directory/
+wget https://c.sk.ee/EE-GovCA2018.pem.crt
+wget https://www.sk.ee/upload/files/EE_Certification_Centre_Root_CA.pem.crt
+wget https://c.sk.ee/esteid2018.pem.crt
+wget https://www.skidsolutions.eu/upload/files/ESTEID-SK_2015.pem.crt
+...
+openssl x509 -addreject clientAuth -trustout -in EE-GovCA2018.pem.crt -out EE-GovCA2018_trusted.pem.crt
+openssl x509 -addreject clientAuth -trustout -in EE_Certification_Centre_Root_CA.pem.crt -out EE_Certification_Centre_Root_CA_trusted.pem.crt
+openssl x509 -addtrust clientAuth -trustout -in esteid2018.pem.crt -out esteid2018_trusted.pem.crt
+openssl x509 -addtrust clientAuth -trustout -in ESTEID-SK_2015.pem.crt -out ESTEID-SK_2015_trusted.pem.crt
+...
+rm EE-GovCA2018.pem.crt
+rm EE_Certification_Centre_Root_CA.pem.crt
+rm esteid2018.pem.crt
+rm ESTEID-SK_2015.pem.crt
+```
+
+Note that it is important to include the certificate of root CAs and
+implicitly configure clientAuth reject for them.
+
+When configuring Apache in this way, it is also neccessary to use the
+SSLCADNRequestPath directive, which specifies the list of acceptable
+CA-s, which are sent to the client over the TLS handshake.
+
+``` bash
+cd /path/to/client_request_CAs_directory/
+wget https://c.sk.ee/esteid2018.pem.crt
+wget https://www.skidsolutions.eu/upload/files/ESTEID-SK_2015.pem.crt
+openssl rehash /path/to/client_request_CAs_directory/
+```
+
+After specifying trust settings for individual certificates, allow TLS
+server to only trust these CAs and to request specific certificates from
+clients (configuration example is given for Apache mod_ssl):
+
+``` apache
+...
+SSLEngine on
+SSLCertificateFile ...
+SSLCertificateKeyFile ...
+SSLCACertificatePath /path/to/trusted_certificates_directory/
+SSLCADNRequestPath /path/to/client_request_CAs_directory/
+...
+```
+
+### ID-card web-extension based plugin not recommended
+
+On ID-card authentication prefer to use TLS authentication.
+Web-extension based authentication in not recommended until new version
+is provided by Estonian Government.
+
+### Use OCSP to check for the validity of certificate
+
+SK Identity Solutions provides OCSP service to check for the validity of
+issued certificates. More details are available at
+<https://www.skidsolutions.eu/en/services/validity-confirmation-services/>
+
+Configuration example is given for Apache mod_ssl:
+
+``` apache
+...
+SSLEngine on
+SSLOCSPEnable leaf
+SSLOCSPDefaultResponder "http://responder.example.com:8888/responder"
+SSLOCSPOverrideResponder on
+...
+```
+
+### Only accept certificates with trusted issuance policy
+
+It is important to only accept these certificates, which correspond to
+production ID-cards, Digi-ID and other identity documents. An attacker
+could present other certificates as well and in some cases this might
+lead to a vulnerability.
+
+Issuance policy is recorded in the certificate extension
+`X509v3 Certificate Policies` and contains an OID identifier. Identifier
+values of issuance policies are listed at the page
+<https://www.skidsolutions.eu/en/repository/CP/> and
+<https://www.skidsolutions.eu/upload/files/SK-CPR-ESTEID2018-EN-v1_2_20200630.pdf>.
+
+Following table compiles a helpful list of policies relevant to accept
+in the TLS-CCA authentication sessions.
+
+| Name of the CP                                           | Issuing CA     | OID value </br> (authentication certificate) |
+|:---------------------------------------------------------|:---------------|:---------------------------------------------|
+| CP for older ID-card                                     | ESTEID-SK 2015 | 1.3.6.1.4.1.10015.1.1                        |
+| CP for older Digi-ID and older Digi-ID of e-residents    | ESTEID-SK 2015 | 1.3.6.1.4.1.10015.1.2                        |
+| CP for newer ID-card of Estonian citizen                 | ESTEID2018     | 1.3.6.1.4.1.51361.1.1.1                      |
+| CP for newer ID-card of EU citizen                       | ESTEID2018     | 1.3.6.1.4.1.51361.1.1.2                      |
+| CP for newer Digi-ID                                     | ESTEID2018     | 1.3.6.1.4.1.51361.1.1.3                      |
+| CP for digital identity card of e-resident               | ESTEID2018     | 1.3.6.1.4.1.51361.1.1.4                      |
+| CP for residence card of long-term resident              | ESTEID2018     | 1.3.6.1.4.1.51361.1.1.5                      |
+| CP for residence card of temporary resident              | ESTEID2018     | 1.3.6.1.4.1.51361.1.1.6                      |
+| CP for residence card of family members of citizen of EU | ESTEID2018     | 1.3.6.1.4.1.51361.1.1.7                      |
+| CP for diplomatic identity card                          | ESTEID2018     | 1.3.6.1.4.1.51455.1.1.1                      |
+
+Unfortunately, filtering is not possible with only a TLS-server
+configuration. RP would need to export the full client certificate from
+the TLS session to the application server and then apply filtering with
+PHP or other applications.
+
+Configuration example with Apache mod_ssl:
+
+``` apache
+...
+SSLEngine on
+...
+SSLOptions +ExportCertData
+...
+```
+
+and source code example with PHP:
+
+``` php
+$cert = getenv('SSL_CLIENT_CERT');
+$x509 = openssl_x509_parse($cert);
+$certificatePolicies = 'Policy: 1.3.6.1.4.1.51361.1.1.1';
+if(preg_match("/$certificatePolicies$/m", $ssl['extensions']['certificatePolicies']) == 0) {
+    echo "OK\n";
+}
+```
+
+Note that demo code examples only use a single OID value. Production
+systems would have to use the whole table.
+
+### Only accept certificates with trusted key usage
+
+It is important to only accept these certificates, which have the \"TLS
+Web Client Authentication\" extension and are issued by trusted CAs.
+
+Partial configuration example for Apache:
+
+``` apache
+...
+<Location "/">
+Require expr "TLS Web Client Authentication, E-mail Protection" in PeerExtList('extendedKeyUsage')
+</Location>
+...
+```
+
+and partial configuration example for F5 BIG-IP loadbalancer:
+
+``` tcl
+when CLIENTSSL_CLIENTCERT {
+    HTTP::release
+    if { [SSL::cert count] < 1 } {
+        reject
+    }
+    set client_cert [SSL::cert 0]
+    set clientCA [X509::cert_fields $client_cert [SSL::verify_result] issuer ]
+    #If issuer contains "-SK 20" assume it is a SK certificate and process further
+    if {($clientCA contains "-SK 20") } {
+            if {($clientCA contains "ESTEID-SK 20") } {
+            #If issued by ESTEID check if it is mobile-id or not, mobile-ID profile doesn't have TLS web auth enabled
+            if { !([X509::extensions $client_cert] contains "TLS Web Client Authentication") } {
+                log local0. "Invalid certificate used for authentication, IP: [IP::client_addr], Issued by: $clientCA"
+                reject
+            }
+        } else {
+            #Not issued by ESTEID, shouldn't allow TLS auth
+            log local0. "Invalid certificate used for authentication, IP: [IP::client_addr], Issued by: $clientCA"
+            reject
+        }
+    }
+}
+```
 
 ## Defence: use distinguishing and well-known `serviceName` and `displayText`
 
