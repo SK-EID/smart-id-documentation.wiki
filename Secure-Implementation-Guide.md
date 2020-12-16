@@ -500,7 +500,7 @@ and source code example with PHP:
 $cert = getenv('SSL_CLIENT_CERT');
 $x509 = openssl_x509_parse($cert);
 $certificatePolicies = 'Policy: 1.3.6.1.4.1.51361.1.1.1';
-if(preg_match("/$certificatePolicies$/m", $ssl['extensions']['certificatePolicies']) == 0) {
+if(preg_match("/$certificatePolicies$/m", $x509['extensions']['certificatePolicies']) == 0) {
     echo "OK\n";
 }
 ```
