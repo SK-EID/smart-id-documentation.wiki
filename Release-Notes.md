@@ -2,6 +2,14 @@
 
 # Release notes
 
+# Release notes
+
+## Smart-ID App v20.9
+Released: 14.01.2021
+
+* Fixed texts in confirmationMessage flow
+* Enabled ABIV OAuth
+
 ## Smart-ID App v20.8
 Released: 23.11.2020
 
