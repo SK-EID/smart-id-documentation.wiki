@@ -4,6 +4,11 @@
 
 # Release notes
 
+## Smart-ID App v20.10
+Released: 21.01.2021
+
+* Fixed texts
+
 ## Smart-ID App v20.9
 Released: 14.01.2021
 
