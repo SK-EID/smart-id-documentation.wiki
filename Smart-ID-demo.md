@@ -62,7 +62,7 @@ Your Smart-ID account is now ready to use
 
 To see the Smart-ID in action and to actually use it to log into a website and give the digital signature, you can try the following beta services.
 
-*   [http://smid.demo.sk.ee/](http://smid.demo.sk.ee/#login) Bank123 demo portal to demonstrate Smart-ID for online banking services
+*   [https://smid.demo.sk.ee/](https://smid.demo.sk.ee/#login) Bank123 demo portal to demonstrate Smart-ID for online banking services
 
 **Disclaimer**
 
