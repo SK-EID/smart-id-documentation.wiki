@@ -15,6 +15,12 @@
 |  base URL v1 | https://rp-api.smart-id.com/v1/ |
 |  base URL v2 | https://rp-api.smart-id.com/v2/ |
 
+## IP addresses
+We recommend [Implementing HTTPS pinning](https://github.com/SK-EID/smart-id-documentation/wiki/Implementing-HTTPS-pinning) but if you have IP address whitelisting in use:
+
+| DNS name | IP addresses |
+|---|---|
+| rp-api.smart-id.com | 62.65.42.57<br />195.13.185.55<br />81.16.238.22|
 
 * Add Smart-ID to your e-service! [Order now!](https://sk.ee/en/services/smart-id/)  
 * [Contact](https://github.com/SK-EID/smart-id-documentation/wiki/Contact)
