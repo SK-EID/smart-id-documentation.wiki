@@ -19,6 +19,8 @@
         app](#defence-ask-users-to-select-correct-verification-code-with-smart-id-app)
     -   [Defence: display information about last authentication to
         users](#defence-display-information-about-last-authentication-to-users)
+    -   [Defence: display generic error
+        messages](#defence-display-generic-error-messages)
     -   [Defence: show history of operations on the
         website](#defence-show-history-of-operations-on-the-website)
     -   [Defence: show details of transactions in the displayText with
@@ -308,6 +310,7 @@ following information:
 | select correct VC                    | SHOULD    | yes                            | yes                               | yes                            | no                              | no                            |
 | display last authentication details  | SHOULD    | yes                            | yes                               | yes                            | yes                             | yes                           |
 | display history of operations        | SHOULD    | yes                            | yes                               | yes                            | yes                             | yes                           |
+| display generic error messages       | MUST      | yes                            | yes                               | yes                            | yes                             | no                            |
 | include details in displayText       | MUST      | yes                            | yes                               | yes                            | no                              | no                            |
 | ask for non-public id                | SHOULD    | yes                            | yes                               | yes                            | yes                             | no                            |
 | track trusted browsers               | SHOULD    | yes                            | no                                | yes                            | yes                             | no                            |
@@ -335,6 +338,7 @@ described threats.
 | select correct VC                    | yes              | no             | no             | no               | no                          | no                                |
 | display last authentication details  | some             | no             | no             | no               | some                        | some                              |
 | display history of operations        | some             | no             | no             | no               | some                        | some                              |
+| display generic error messages       | no               | some           | some           | some             | some                        | some                              |
 | include details in displayText       | some             | no             | no             | no               | yes                         | yes                               |
 | ask for non-public id                | yes              | yes            | yes            | yes              | no                          | some                              |
 | track trusted browsers               | some             | no             | no             | no               | some                        | no                                |
@@ -638,6 +642,54 @@ This will help users to recognise the last login details and increase
 their confidence that nobody else has accessed their account after their
 last login. If they don\'t recognise the last session, the user can
 contact the RP\'s user support and raise the alarm.
+
+## Defence: display generic error messages
+
+With password-based authentication systems, it was a good practice
+(<https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html#authentication-responses>)
+to show same error message for two cases:
+
+-   username was incorrect and the account didn\'t exist, and
+-   username was correct, but the password was incorrect.
+
+This helps to prevent the user account enumeration
+([WSTG-IDNT-04](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/03-Identity_Management_Testing/04-Testing_for_Account_Enumeration_and_Guessable_User_Account)).
+With Mobile-ID and Smart-ID services, following the same principle helps
+to prevent data mining for attack preparation. It also makes some
+phishing attacks more difficult.
+
+Mobile-ID RP API and Smart-ID RP API return different error codes to
+help debuging:
+
+-   Mobile-ID RP API, HTTP 200, \"result\": \"NOT_MID_CLIENT\" \--
+    \"Given user has no active certificates and is not MID client\"
+-   Smart-ID RP API, HTTP 404 \-- \"object described in URL was not
+    found, essentially meaning that the user does not have an account in
+    Smart-ID system\"
+-   Smart-ID RP API, HTTP 471 \-- \"No suitable account of requested
+    type found, but user has some other accounts\"
+
+However, it is the reponsibility of the RP not to show different UI
+messages for those cases, but to follow generic, uniform pattern:
+
+1.  Request new authentication session from the Mobile-ID or Smart-ID
+    API with the user identifier.
+2.  In case the API responded with the new authentication session:
+    1.  Display the text \"Authentication session started, verification
+        code 1234\" with the value of the verification code given by
+        Mobile-ID or Smart-ID API
+    2.  In case the authentication is successful, continue with the
+        login
+    3.  In case the authentication session is timed out after 120
+        seconds, show the error message \"User account not found or user
+        didn\'t responded in time\"
+3.  In case the API responded with \"NOT_MID_CLIENT\" or \"HTTP 404\" or
+    \"HTTP 471\":
+    1.  Generate random verification code value
+    2.  Display the text \"Authentication session started, verification
+        code 1234\"
+    3.  Wait for 120 seconds and then show the error message \"User
+        account not found or user didn\'t responded in time\"
 
 ## Defence: show history of operations on the website
 
