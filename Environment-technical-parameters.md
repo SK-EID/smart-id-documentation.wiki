@@ -66,7 +66,10 @@ DEMO relyingPartyUUID has no access to Smart-ID Basic accounts. If you would lik
 | WRONG_VC  |EE<br/>LT<br/>LV|PNOEE-30403039972-5ND9-Q<br/>PNOLT-30403039972-S7QN-Q<br/>PNOLV-030403-10075-ZH4M-Q  | |
 | TIMEOUT |EE<br/>LT<br/>LV| PNOEE-30403039983-5NFT-Q<br/>PNOLT-30403039983-SXWK-Q<br/>PNOLV-030403-10083-MFRZ-Q | |
 
-## Old accounts, soon will be deprecated
+## Old accounts
+!! NB !! These should be replaced with newer accounts, soon to be deleted 
+
+!! NB !! All accounts are working with all RP-API versions
 
 |  EndResult | Country | national-identity-number | certificateLevel | Document Number |
 |---|---|---|---|---|
