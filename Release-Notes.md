@@ -1,4 +1,5 @@
 <div class="content-section">
+
 ## Smart-ID App v21.4
 Released: 12.07.2021
 
