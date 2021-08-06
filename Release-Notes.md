@@ -1,8 +1,9 @@
 <div class="content-section">
+## Smart-ID App v21.4
+Released: 12.07.2021
 
-# Release notes
-
-# Release notes
+* Added Huawei support, works with Android phones without google services (released in Huawei App Gallery)
+* Added HUAWEI Mobile Services (push messages) support (updated app version 21.4.242 available from 09.08.2021)
 
 ## Smart-ID App v20.10
 Released: 21.01.2021
