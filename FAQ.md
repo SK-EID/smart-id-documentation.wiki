@@ -25,6 +25,30 @@ Still we have in our 2020 roadmap some developments that will make app-2-app int
 ### What information contains the Smart-ID certificate?
 Detailed info is at document Certificate and OCSP Profile for Smart-ID available at https://www.sk.ee/en/repository/profiles/
 
+### Where can I find users personal code?
+User's personal code can be found from certificate's attribute SERIALNUMBER. This attribute can contain personal number, a national identity card number or passport number.
+
+**NB! Please do not use personal code from certificate's Common Name (CN) field. Newer certificates contain only surName (SN) and givenName (G) in CN field.**
+
+Examples: 
+- PNOEE-47101010033
+- PASUA-PU12345
+- IDCUA-47101010033
+
+Number format follows clause 5.1.3 of ETSI EN 319 412-1. 
+Natural identity type „PNO“ is used when national level personal identity number is available. Natural identity type „PAS“ is used for passport number and identity type „IDC“ is used for national identity card number. Detailed info from [Certificate and OCSP Profile for Smart-ID](https://www.skidsolutions.eu/upload/files/SK-CPR-SMART-ID-EN-v4_4-20210512.pdf)
+
+Personal code from CN will be removed in stages, depends on registration method. Testing in DEMO environment is available:
+| Registration method | Demo availability from|
+|---|---|
+| Biometric | 2021-07-09 |
+| Existing Smart-ID | 2021-07-09 |
+| BankOffice | 2021-07-09 |
+| ID-Card | TBD |
+| Mobile-ID | TBD |
+| Banklink | TBD |
+
+
 ## Error handling
 ### How to handle error 471 (No suitable account of requested type found, but user has some other accounts)?
 User is having Smart-ID Basic account which has limited access: it can be used for online banking, but user won’t be able to log in to other e-services, sign documents etc.
