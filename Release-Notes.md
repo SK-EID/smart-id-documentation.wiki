@@ -1,5 +1,20 @@
 <div class="content-section">
 
+## Smart-ID App v21.3
+Released: 01.09.2021
+### Added
+* Implemented registration with other device Smart-ID
+* Show attack report modal when transaction is cancelled
+### Removed
+* Removed interactive upgrade functionality with lib v16 upgrade
+### Fixed
+* Fixed incorrect display on error messages 580 and 480
+* Fix Android back function
+* Fix creating duplicate otp SMS
+* Other bug fixes, performance and usability improvements.
+### Security
+* Updated third-party libraries
+
 ## Smart-ID App v21.4
 Released: 12.07.2021
 
