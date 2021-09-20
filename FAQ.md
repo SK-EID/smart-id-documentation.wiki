@@ -48,6 +48,20 @@ Personal code from CN will be removed in stages, depends on registration method.
 | Mobile-ID | TBD |
 | Banklink | TBD |
 
+### Where can I find users date of birth?
+Birth of date is encoded into personal identity code. Latvian new personal identity code format is exception thow. 
+Special birth of date field will be added to Smart-ID certificates in stages and only for QUALIFIED accounts. For convinience
+[smart-id-java-client](https://github.com/SK-EID/smart-id-java-client) has special function [getDateOfBirth](https://github.com/SK-EID/smart-id-java-client/blob/master/src/main/java/ee/sk/smartid/util/NationalIdentityNumberUtil.java#L34) for that. Similar function will be added to [smart-id-php-client](https://github.com/SK-EID/smart-id-php-client) as well.
+
+Testing in DEMO environment is available with new [testnumbers](https://github.com/SK-EID/smart-id-documentation/wiki/Environment-technical-parameters/_compare/26890ca842e3988f4ad3f254cb30c95ef1f71e2f...327cf9cc52d1080d1f247b9fe8462377f7281ace) and with next registration methods:
+| Registration method | Demo availability from|
+|---|---|
+| Biometric | 2021-07-09 |
+| Existing Smart-ID | 2021-07-09 |
+| BankOffice | TBD |
+| ID-Card | TBD |
+| Mobile-ID | TBD |
+| Banklink | TBD |
 
 ## Error handling
 ### How to handle error 471 (No suitable account of requested type found, but user has some other accounts)?
