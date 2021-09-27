@@ -51,7 +51,7 @@ Personal code from CN will be removed in stages, depends on registration method.
 ### Where can I find users date of birth?
 Birth of date is encoded into personal identity code. Latvian new personal identity code format is exception thow. 
 Special birth of date field will be added to Smart-ID certificates in stages and only for QUALIFIED accounts. For convinience
-[smart-id-java-client](https://github.com/SK-EID/smart-id-java-client) has special function [getDateOfBirth](https://github.com/SK-EID/smart-id-java-client/blob/master/src/main/java/ee/sk/smartid/util/NationalIdentityNumberUtil.java#L34) for that. Similar function will be added to [smart-id-php-client](https://github.com/SK-EID/smart-id-php-client) as well.
+[smart-id-java-client](https://github.com/SK-EID/smart-id-java-client/blob/master/CHANGELOG.md#21---2021-07-07) and [smart-id-php-client](https://github.com/SK-EID/smart-id-php-client/blob/master/CHANGELOG.md#21---2021-09-24) have special function [getDateOfBirth](https://github.com/SK-EID/smart-id-java-client/blob/master/src/main/java/ee/sk/smartid/util/NationalIdentityNumberUtil.java#L34) and [getDateOfBirth](https://github.com/SK-EID/smart-id-php-client/blob/master/src/Sk/SmartId/Util/NationalIdentityNumberUtil.php#L27) for that.
 
 Testing in DEMO environment is available with new [testnumbers](https://github.com/SK-EID/smart-id-documentation/wiki/Environment-technical-parameters/_compare/26890ca842e3988f4ad3f254cb30c95ef1f71e2f...327cf9cc52d1080d1f247b9fe8462377f7281ace) and with next registration methods:
 | Registration method | Demo availability from|
