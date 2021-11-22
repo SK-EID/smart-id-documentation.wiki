@@ -1,5 +1,13 @@
 <div class="content-section">
 
+## Smart-ID App v21.5
+Released: 23.11.2021
+### Added
+* New account renewal method - using your existing Smart-ID account to register a new account;
+* option in menu to turn Smart-ID PIN entry touch feedback on/off;
+### Fixed
+* General bug fixes, performance and usability improvements.
+
 ## Smart-ID App v21.3
 Released: 01.09.2021
 ### Added
