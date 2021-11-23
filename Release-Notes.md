@@ -5,7 +5,12 @@ Released: 23.11.2021
 ### Added
 * New account renewal method - using your existing Smart-ID account to register a new account;
 * option in menu to turn Smart-ID PIN entry touch feedback on/off;
+* Enabled attack report modal in live app (iOS);
+
 ### Fixed
+* AppError.APP_WEBVIEW_ERROR on older phones (Android);
+* hardware back button issue with SID2SID authentication (Android);
+* app push token error not displayed or empty token returned (Android);
 * General bug fixes, performance and usability improvements.
 
 ## Smart-ID App v21.3
