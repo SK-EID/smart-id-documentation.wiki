@@ -39,19 +39,19 @@ Number format follows clause 5.1.3 of ETSI EN 319 412-1.
 Natural identity type „PNO“ is used when national level personal identity number is available. Natural identity type „PAS“ is used for passport number and identity type „IDC“ is used for national identity card number. Detailed info from [Certificate and OCSP Profile for Smart-ID](https://www.skidsolutions.eu/upload/files/SK-CPR-SMART-ID-EN-v4_4-20210512.pdf)
 
 Personal code from CN will be removed in stages, depends on registration method. Testing in DEMO environment is available:
-| Registration method | Demo availability from|
+| Registration method | Demo availability from |
 |---|---|
 | Biometric | 2021-07-09 |
 | Existing Smart-ID | 2021-07-09 |
 | BankOffice | 2021-07-09 |
-| ID-Card | TBD |
-| Mobile-ID | TBD |
-| Banklink | TBD |
+| ID-Card | 2022-02-07 |
+| Mobile-ID | 2022-02-07 |
+| Banklink | 2022-02-07 |
 
 ### Where can I find users date of birth?
 Birth of date is encoded into personal identity code. Latvian new personal identity code format is exception thow. 
 Special birth of date field will be added to Smart-ID certificates in stages and only for QUALIFIED accounts. For convinience
-[smart-id-java-client](https://github.com/SK-EID/smart-id-java-client/blob/master/CHANGELOG.md#21---2021-07-07) and [smart-id-php-client](https://github.com/SK-EID/smart-id-php-client/blob/master/CHANGELOG.md#21---2021-09-24) have special function [getDateOfBirth](https://github.com/SK-EID/smart-id-java-client/blob/master/src/main/java/ee/sk/smartid/util/NationalIdentityNumberUtil.java#L34) and [getDateOfBirth](https://github.com/SK-EID/smart-id-php-client/blob/master/src/Sk/SmartId/Util/NationalIdentityNumberUtil.php#L27) for that.
+[smart-id-java-client](https://github.com/SK-EID/smart-id-java-client/blob/master/CHANGELOG.md#21---2021-07-07) and [smart-id-php-client](https://github.com/SK-EID/smart-id-php-client/blob/master/CHANGELOG.md#21---2021-09-24) have special function [getDateOfBirth](https://github.com/SK-EID/smart-id-java-client/blob/master/src/main/java/ee/sk/smartid/util/NationalIdentityNumberUtil.java#L45) and [getDateOfBirth](https://github.com/SK-EID/smart-id-php-client/blob/master/src/Sk/SmartId/Util/NationalIdentityNumberUtil.php#L12) for that. For getting that info directly from certificate see [getDateOfBirthCertificateAttribute](https://github.com/SK-EID/smart-id-java-client/blob/91dd285a263f76d913b9d1aeeb4fcfbe8147da3e/src/main/java/ee/sk/smartid/util/CertificateAttributeUtil.java#L65) and [getDateOfBirthFromCertificateField](https://github.com/SK-EID/smart-id-php-client/blob/master/src/Sk/SmartId/Util/CertificateAttributeUtil.php#L35)
 
 Testing in DEMO environment is available with new [testnumbers](https://github.com/SK-EID/smart-id-documentation/wiki/Environment-technical-parameters/_compare/26890ca842e3988f4ad3f254cb30c95ef1f71e2f...327cf9cc52d1080d1f247b9fe8462377f7281ace) and with next registration methods:
 | Registration method | Demo availability from|
