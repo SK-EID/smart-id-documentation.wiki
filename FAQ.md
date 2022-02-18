@@ -38,15 +38,15 @@ Examples:
 Number format follows clause 5.1.3 of ETSI EN 319 412-1. 
 Natural identity type „PNO“ is used when national level personal identity number is available. Natural identity type „PAS“ is used for passport number and identity type „IDC“ is used for national identity card number. Detailed info from [Certificate and OCSP Profile for Smart-ID](https://www.skidsolutions.eu/upload/files/SK-CPR-SMART-ID-EN-v4_4-20210512.pdf)
 
-Personal code from CN will be removed in stages, depends on registration method. Testing in DEMO environment is available:
-| Registration method | Demo availability from |
-|---|---|
-| Biometric | 2021-07-09 |
-| Existing Smart-ID | 2021-07-09 |
-| BankOffice | 2021-07-09 |
-| ID-Card | 2022-02-07 |
-| Mobile-ID | 2022-02-07 |
-| Banklink | 2022-02-07 |
+Personal code from CN will be removed in stages, depends on registration method. Testing in DEMO environment is available.
+| Registration method | Demo availability from | Certificates issued in production |
+|---|---|---|
+| Biometric | 2021-07-09 | 2022-05-15 |
+| Existing Smart-ID | 2021-07-09 | 2022-05-15 |
+| BankOffice | 2021-07-09 | 2022-05-15 |
+| ID-Card | 2022-02-07 | TBD |
+| Mobile-ID | 2022-02-07 | TBD |
+| Banklink | 2022-02-07 | TBD |
 
 ### Where can I find users date of birth?
 Birth of date is encoded into personal identity code. Latvian new personal identity code format is exception thow. 
