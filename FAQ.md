@@ -55,7 +55,7 @@ Special birth of date field will be added to Smart-ID certificates in stages and
 
 Testing in DEMO environment is available with new [test accounts](https://github.com/SK-EID/smart-id-documentation/wiki/Environment-technical-parameters)  PNOEE-39912319997-AAAA-Q and PNOLT-39912319997-AAAA-Q and with next registration methods:
 | Registration method | Demo availability from | Certificates issued in production |
-|---|---|
+|---|---|---|
 | Biometric | 2021-07-09 | 2021-05-20
 | Existing Smart-ID | TBD | TBD 
 | BankOffice | TBD | TBD 
