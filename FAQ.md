@@ -54,14 +54,14 @@ Special birth of date field will be added to Smart-ID certificates in stages and
 [smart-id-java-client](https://github.com/SK-EID/smart-id-java-client/blob/master/CHANGELOG.md#21---2021-07-07) and [smart-id-php-client](https://github.com/SK-EID/smart-id-php-client/blob/master/CHANGELOG.md#21---2021-09-24) have special function [getDateOfBirth](https://github.com/SK-EID/smart-id-java-client/blob/master/src/main/java/ee/sk/smartid/util/NationalIdentityNumberUtil.java#L45) and [getDateOfBirth](https://github.com/SK-EID/smart-id-php-client/blob/master/src/Sk/SmartId/Util/NationalIdentityNumberUtil.php#L12) for that. For getting that info directly from certificate see [getDateOfBirthCertificateAttribute](https://github.com/SK-EID/smart-id-java-client/blob/91dd285a263f76d913b9d1aeeb4fcfbe8147da3e/src/main/java/ee/sk/smartid/util/CertificateAttributeUtil.java#L65) and [getDateOfBirthFromCertificateField](https://github.com/SK-EID/smart-id-php-client/blob/master/src/Sk/SmartId/Util/CertificateAttributeUtil.php#L35)
 
 Testing in DEMO environment is available with new [test accounts](https://github.com/SK-EID/smart-id-documentation/wiki/Environment-technical-parameters)  PNOEE-39912319997-AAAA-Q and PNOLT-39912319997-AAAA-Q and with next registration methods:
-| Registration method | Demo availability from|
+| Registration method | Demo availability from | Certificates issued in production |
 |---|---|
-| Biometric | 2021-07-09 |
-| Existing Smart-ID | 2021-07-09 |
-| BankOffice | TBD |
-| ID-Card | TBD |
-| Mobile-ID | TBD |
-| Banklink | TBD |
+| Biometric | 2021-07-09 | 2021-05-20
+| Existing Smart-ID | TBD | TBD 
+| BankOffice | TBD | TBD 
+| ID-Card | TBD | TBD 
+| Mobile-ID | TBD | TBD
+| Banklink | TBD | TBD
 
 ## Error handling
 ### How to handle error 471 (No suitable account of requested type found, but user has some other accounts)?
