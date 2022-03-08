@@ -56,7 +56,7 @@ DEMO relyingPartyUUID has no access to Smart-ID Basic accounts. If you would lik
 
 |  EndResult | Country | Document Number | Comment |
 |---|---|---|---|
-| OK | EE<br/>LT<br/>LV | PNOEE-30303039914-D961-Q<br />PNOLT-30303039914-PBZK-Q<br />PNOLV-030303-10012-0DJ2-Q | |
+| OK | EE<br/>LT<br/>LV | PNOEE-30303039914-FF8B-Q<br />PNOLT-30303039914-PBZK-Q<br />PNOLV-030303-10012-0DJ2-Q | |
 | OK | EE<br/>LT<br/>LV | PNOEE-30303039816-MD2B-Q<br />PNOLT-30303039816-2DB5-Q<br /> PNOLV-030303-10215-HG7F-Q| User has other active account|
 | OK | EE<br/>LT<br/>LV | PNOEE-30303039903-1DNH-Q<br />PNOLT-30303039903-FMB7-Q<br /> PNOLV-030303-10004-78XJ-Q| No numbers in names|
 | OK | EE<br/>LT<br/>LV | PNOEE-39912319997-AAAA-Q<br />PNOLT-39912319997-AAAA-Q<br /> PNOLV-311299-19993-AAAA-Q<br />PNOLV-329999-99901-AAAA-Q| New certificate profile: <br> no personal code in CN <br> dateOfBirth in separate field|
