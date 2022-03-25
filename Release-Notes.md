@@ -1,5 +1,16 @@
 <div class="content-section">
 
+## Smart-ID App v21.6
+Released: TBA
+### Fixed
+* Improve phone number validation
+* Ignore OTP invalid error when automatic detection. SMS can sometimes arrive late and trigger this error before correct sms arrives.
+### Added
+* Added account document capabilities notification. (Message when account usage is limited)
+* Add menu item for PIN change info (link to FAQ article). 
+### Security
+* Updated 3rd party dependencies
+
 ## Smart-ID App v21.5
 Released: 23.11.2021
 ### Added
