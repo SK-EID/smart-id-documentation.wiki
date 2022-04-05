@@ -41,9 +41,9 @@ Natural identity type „PNO“ is used when national level personal identity nu
 Personal code from CN will be removed in stages, depends on registration method. Testing in DEMO environment is available.
 | Registration method | Demo availability from | Certificates issued in production |
 |---|---|---|
-| Biometric | 2021-07-09 | 2022-05-15 |
-| Existing Smart-ID | 2021-07-09 | 2022-05-15 |
-| BankOffice | 2021-07-09 | 2022-05-15 |
+| Biometric | 2021-07-09 | 2022-05-17 |
+| Existing Smart-ID | 2021-07-09 | 2022-05-17 |
+| BankOffice | 2021-07-09 | 2022-05-17 |
 | ID-Card | 2022-02-07 | TBD |
 | Mobile-ID | 2022-02-07 | TBD |
 | Banklink | 2022-02-07 | TBD |
