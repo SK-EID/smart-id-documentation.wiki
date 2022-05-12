@@ -431,12 +431,6 @@ SSLCADNRequestPath /path/to/client_request_CAs_directory/
 ...
 ```
 
-### ID-card web-extension based plugin not recommended
-
-On ID-card authentication prefer to use TLS authentication.
-Web-extension based authentication in not recommended until new version
-is provided by Estonian Government.
-
 ### Use OCSP to check for the validity of certificate
 
 SK Identity Solutions provides OCSP service to check for the validity of
