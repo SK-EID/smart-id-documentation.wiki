@@ -1,7 +1,11 @@
 <div class="content-section">
+## Smart-ID App iOS v21.6.13
+Released: 22.08.2022
+### Fixed
+* Fixed issues with iOS 16 
 
 ## Smart-ID App v21.6
-Released: TBA
+Released: 09.05.2022
 ### Fixed
 * Improve phone number validation
 * Ignore OTP invalid error when automatic detection. SMS can sometimes arrive late and trigger this error before correct sms arrives.
