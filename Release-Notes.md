@@ -1,4 +1,5 @@
 <div class="content-section">
+
 ## Smart-ID App iOS v21.6.13
 Released: 22.08.2022
 ### Fixed
