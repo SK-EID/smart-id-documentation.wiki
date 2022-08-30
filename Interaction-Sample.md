@@ -23,8 +23,8 @@ Sample requests with app visualization:
 }
 ```
 </td>
-<td> 
-![](images/displayTextAndPIN_1.png|width=300)
+<td>
+![](https://github.com/SK-EID/smart-id-documentation/wiki/images/displayTextAndPIN_1.png|width=300)
 </td>
 </tr>
 <tr>
