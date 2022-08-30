@@ -1,5 +1,5 @@
 Sample requests with app visualization:
-
+ 
 <table>
 <tr>
 <td> Request </td> <td> App visualization</td>
@@ -24,7 +24,7 @@ Sample requests with app visualization:
 ```
 </td>
 <td>
-![](https://github.com/SK-EID/smart-id-documentation/wiki/images/displayTextAndPIN_1.png|width=300)
+<img src="images/displayTextAndPIN_1.png" width="200">
 </td>
 </tr>
 <tr>
@@ -48,8 +48,8 @@ Sample requests with app visualization:
 ```
 </td>
 <td> 
-![](images/verificationCodeChoice_1.png|width=300)
-![](images/verificationCodeChoice_2.png|width=300)
+<img src="images/verificationCodeChoice_1.png" width="200">
+<img src="images/verificationCodeChoice_2.png" width="200">
 </td>
 </tr>
 
@@ -77,8 +77,8 @@ Sample requests with app visualization:
 ```
 </td>
 <td> 
-![](images/confirmationMessage_1.png|width=300)
-![](images/confirmationMessage_2.png|width=300)
+<img src="images/confirmationMessage_1.png" width="200">
+<img src="images/confirmationMessage_2.png" width="200">
 </td>
 </tr>
 
@@ -107,8 +107,8 @@ Sample requests with app visualization:
 ```
 </td>
 <td> 
-![](images/confirmationMessageAndVerificationCodeChoice_1.png|width=300)
-![](images/confirmationMessageAndVerificationCodeChoice_2.png|width=300)
+<img src="images/confirmationMessageAndVerificationCodeChoice_1.png" width="200">
+<img src="images/confirmationMessageAndVerificationCodeChoice_2.png" width="200">
 </td>
 </tr>
 </table>
