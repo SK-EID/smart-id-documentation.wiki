@@ -2,7 +2,7 @@ Sample requests with app visualization:
  
 <table>
 <tr>
-<td> Request </td> <td> App visualization</td>
+<td style="width:60%"> Request </td> <td colspan="2"> App visualization</td>
 </tr>
 <tr>
 <td>
@@ -23,12 +23,12 @@ Sample requests with app visualization:
 }
 ```
 </td>
-<td>
+<td colspan="2">
 <img src="images/displayTextAndPIN_1.png" width="200">
 </td>
 </tr>
 <tr>
-<td>
+<td style="width:60%">
 
 ```
 {
@@ -49,12 +49,13 @@ Sample requests with app visualization:
 </td>
 <td> 
 <img src="images/verificationCodeChoice_1.png" width="200">
+</td><td>
 <img src="images/verificationCodeChoice_2.png" width="200">
 </td>
 </tr>
 
 <tr>
-<td>
+<td style="width:60%">
 
 ```
 {
@@ -78,12 +79,13 @@ Sample requests with app visualization:
 </td>
 <td> 
 <img src="images/confirmationMessage_1.png" width="200">
+</td><td>
 <img src="images/confirmationMessage_2.png" width="200">
 </td>
 </tr>
 
 <tr>
-<td>
+<td style="width:60%">
 
 ```
 {
@@ -95,7 +97,8 @@ Sample requests with app visualization:
     "allowedInteractionsOrder": [
         {
             "type": "confirmationMessageAndVerificationCodeChoice",
-            "displayText200": "confirmationMessageAndVerificationCodeChoice, max 200 chars of text"
+            "displayText200": 
+"confirmationMessageAndVerificationCodeChoice, max 200 chars of text"
         },
         {
             "type": "verificationCodeChoice",
@@ -108,6 +111,7 @@ Sample requests with app visualization:
 </td>
 <td> 
 <img src="images/confirmationMessageAndVerificationCodeChoice_1.png" width="200">
+</td><td>
 <img src="images/confirmationMessageAndVerificationCodeChoice_2.png" width="200">
 </td>
 </tr>
