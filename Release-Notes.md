@@ -1,5 +1,23 @@
 <div class="content-section">
 
+## Smart-ID App v22.4
+Released: 12.09.2022
+### Added
+* support for in app review.
+
+## Smart-ID App v22.3
+Released: 12.09.2022
+### Added
+* SK logo to transaction.
+* Added SMS OTP support for bank link registration.
+* Updated Service library to v18.
+* support for minor registration with biometric identification
+### Fixed
+* Fixed displayText modal header.
+### Security
+* Updated third-party libraries
+
+
 ## Smart-ID App iOS v21.6.13
 Released: 22.08.2022
 ### Fixed
