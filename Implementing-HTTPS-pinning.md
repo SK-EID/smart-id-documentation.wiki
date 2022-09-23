@@ -13,25 +13,14 @@ https://github.com/SK-EID/smart-id-documentation#226-rp-api-endpoint-authenticat
 Using smart-id-java-client one can comply with the requirement without importing anything directly to Java.
 But it requires changes in the code.
  
-**It is possible to add the certificates from the code (preferred way):**
-
-SmartIdClient.addTrustedSSLCertificates(String ...sslCertificate)<br>
-SmartIdClient.setTrustedSSLCertificates(String ...sslCertificates)
-
-The Base64 encoded certificates can be read in from system parameters.
- 
-**Or certificates can be loaded from a separate Java keystore:**
-
-SmartIdClient.loadSslCertificatesFromKeystore(KeyStore keyStore) 
-
-Release notes for version 1.5:
-https://github.com/SK-EID/smart-id-java-client/blob/master/CHANGELOG.md#15---2019-11-12
+Samples:
+https://github.com/SK-EID/smart-id-java-client/blob/master/README.md#verifying-the-ssl-connection-to-application-provider-sk
 
 ### Smart-ID-PHP-client
 
 Same functionality as Smart-ID-Java-Client is available with the new smart-id-php-client. 
 
-Release notes for version 1.5: https://github.com/SK-EID/smart-id-php-client/blob/master/CHANGELOG.md
+https://github.com/SK-EID/smart-id-php-client/blob/master/README.md#configure-client-details-and-https-pinning
  
 ### Other means
 
