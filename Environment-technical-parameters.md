@@ -37,9 +37,13 @@ We recommend [Implementing HTTPS pinning](https://github.com/SK-EID/smart-id-doc
 |  relyingPartyUUID | 00000000-0000-0000-0000-000000000000 |
 |  relyingPartyName | DEMO |
 
+### sid.demo.sk.ee certificates
+| Serial number (HEX) | Validity | Status | Download |
+|---|---|---|---|
+| 04E258478BB307F9A286B1A75A5F9022| 2022.09.15 00:00.00 -<br>2023.10.17 23:59:59 | in use from 06.10.2022 |​ [DER](https://www.skidsolutions.eu/upload/files/sid_demo_sk_ee_2022_DER.cer "Certificate in DER format"), [PEM](https://www.skidsolutions.eu/upload/files/sid_demo_sk_ee_2022_PEM.crt "Certificate in PEM format") |
+
 Smart-ID login buttons. Free to use! [Download](https://github.com/SK-EID/smart-id-documentation/raw/master/files/Smart-ID_login.zip)  
 
-[Demo TLS Certificate - changed 06.10.2021](certificates/sid_demo_sk_ee_2021_PEM.crt)
 
 ## Smart-ID Basic (ADVANCED) level accounts
 
