@@ -4,7 +4,7 @@ https://github.com/SK-EID/smart-id-documentation#226-rp-api-endpoint-authenticat
 ### rp-api<span></span>.smart-id.com certificates
 | Serial number (HEX) | Validity | Status | Download |
 |---|---|---|---|
-| 01C9AC8D49A632F7FC247F13CBE0C5DB | 2022.09.14 00:00.00 -<br>2023.10.15 23:59:59 | in use from 13.10.2022 |​ [DER](https://www.skidsolutions.eu/upload/files/rp-api_smart_id_com_2022_DER.cer "Certificate in DER format"), [PEM](https://www.skidsolutions.eu/upload/files/rp-api_smart-id_com_2021_PEM.crt "Certificate in PEM format") |
+| 01C9AC8D49A632F7FC247F13CBE0C5DB | 2022.09.14 00:00.00 -<br>2023.10.15 23:59:59 | in use from 13.10.2022 |​ [DER](https://www.skidsolutions.eu/upload/files/rp-api_smart_id_com_2022_DER.cer "Certificate in DER format"), [PEM](https://www.skidsolutions.eu/upload/files/rp-api_smart-id_com_2022_PEM.crt "Certificate in PEM format") |
 |  013644207E9C2392EF55C92EBA5045F4 | 2021.09.14 00:00.00 -<br>2022.10.15 23:59:59 | in use from 02.11.2021 |​ [DER](certificates/rp-api_smart-id_com_2021_DER.crt "Certificate in DER format"), [PEM](certificates/rp-api_smart-id_com_2021_PEM.crt "Certificate in PEM format") |
 |  03A7DE185B1B72ECF7C98A29DF4DFAC7 | 2019.11.01 00:00.00 -<br>2021.11.05 12:00:00 | expired |​  |
 
