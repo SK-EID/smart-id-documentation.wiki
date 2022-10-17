@@ -16,6 +16,7 @@ Released: 12.09.2022
 * Fixed displayText modal header.
 ### Security
 * Updated third-party libraries
+* Disable screen capture on PIN entering screen
 
 
 ## Smart-ID App iOS v21.6.13
