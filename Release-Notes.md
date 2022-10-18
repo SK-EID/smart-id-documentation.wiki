@@ -1,5 +1,14 @@
 <div class="content-section">
 
+## Smart-ID App v22.5
+Released: 18.10.2022
+
+### Fixed
+* camera focus in ABIV registration on the iOS 14 Pro and Pro Max
+
+### Security
+* Updated third-party libraries
+
 ## Smart-ID App v22.4
 Released: 12.09.2022
 ### Added
