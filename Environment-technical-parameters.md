@@ -57,7 +57,6 @@ DEMO relyingPartyUUID has no access to Smart-ID Basic accounts. If you would lik
 # Test accounts for automated testing
 
 ### Accounts
-#### Test account are currently not working. We are aware of the situation and working on a solution.
 |  EndResult | Country | Document Number | Comment |
 |---|---|---|---|
 | OK | EE<br/>LT<br/>LV | PNOEE-50001029996-MOCK-Q<br />PNOLT-50001029996-MOCK-Q<br />PNOLV-020100-29990-MOCK-Q | Adult |
