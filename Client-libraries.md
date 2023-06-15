@@ -15,3 +15,4 @@ Verification code calculation examples
 3rd Party libraries:
 1. [Smart-ID Ruby client - authentication](https://github.com/zippyvision/smart-id-ruby)
 2. [Smart-ID NET client](https://github.com/bogatykh/smart-id-net-client)
+3. [Smart ID Go Library](https://github.com/dknight/go-smartid)
