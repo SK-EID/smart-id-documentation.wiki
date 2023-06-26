@@ -1,5 +1,19 @@
 <div class="content-section">
 
+## Smart-ID App v23.4
+Released: 13.06.2023
+
+### Changed
+* Flutter rewrite
+* Updated Service library to v20
+
+### Added
+* Add android 13 per-app language preferences
+* Add error pages for new MID.
+
+### Security
+Updated third-party libraries
+
 ## Smart-ID App v22.5
 Released: 18.10.2022
 
