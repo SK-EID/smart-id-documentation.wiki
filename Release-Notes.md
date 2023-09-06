@@ -1,5 +1,44 @@
 <div class="content-section">
 
+## Smart-ID App v23.6
+Released: 05.09.2023
+
+###  Fixed
+* Fix push behavior when opened manually.
+* Fix potential edge cases where same transaction can be shown twice.
+* Fix android screen not turning on when transaction arrives on some devices (Huawei EMUI 8).
+* Fix transaction route navigation logic when account upgrade is in progress. Fix duplicate transaction sounds.
+* Fixes same transaction being displayed multiple times and app removed from recents on Android.
+* Fix per-app language preference logic on Android 13+.
+* Fixes transaction logic for all platforms and background push stability for GMS.
+* Fix infinite loader on some iOS devices when opening app.
+* iOS Voiceover: Close button is read out in RU 
+* Fix iOS App sometimes loads forever when opened
+* Fix Error: AppError.appInvalidLibResponse after PIN code lock
+* Use device notification volume for notification sounds if available.
+
+### Added
+* support for in app review (iOS).
+
+### Changed
+* Removed link to ID card registration video.
+
+## Smart-ID App v23.5
+Released: 12.07.2023
+
+### Changed
+* Update service lib to 21.1
+* Updated and reviewed app error codes.
+
+### Fixed
+* different bug fixes
+
+### Added
+* Added new languages: de, fr, nl.
+
+### Security
+* Updated third-party libraries
+
 ## Smart-ID App v23.4
 Released: 13.06.2023
 
