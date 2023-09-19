@@ -1,5 +1,16 @@
 <div class="content-section">
 
+## Smart-ID App v23.7 (iOS)
+Released: 19.09.2023
+Fixed
+* New account does not receive trx before closing/re-opening
+* fixed MRZ reading
+* Prevent double notification sound. Remove notification sound option from menu.
+* Make pin pad touch presses more forgiving so users can tap more quickly.
+
+## Changed
+* Minimum requirement: Operating system iOS 13 or newer 
+
 ## Smart-ID App v23.6
 Released: 05.09.2023
 
