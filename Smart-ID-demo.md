@@ -31,11 +31,11 @@ For using demo environment there is need to install Smart-ID demo app.
 Getting Smart-ID up and running is easy. Follow those easy 4 steps:
 
 1.  **Registration & Installation**
-    1.  Steps to install on Android platform (minimum Android 4.1 required):
+    1.  Steps to install on Android platform (minimum Android 5 required):
 
         [https://play.google.com/apps/testing/com.stagnationlab.sk](https://play.google.com/apps/testing/com.stagnationlab.sk) 
 
-    2.  Steps to install on iOS (minimum iOS12 required):
+    2.  Steps to install on iOS (minimum iOS13 required):
         1.  Download Testflight https://itunes.apple.com/us/app/testflight/id899247664?mt=8
         2.  Join Smart-ID demo beta app in https://testflight.apple.com/join/DoWddZjR
 2.  **Start the app**
