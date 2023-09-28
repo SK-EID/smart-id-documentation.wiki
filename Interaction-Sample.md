@@ -5,7 +5,7 @@ Sample requests with app visualization:
 <td style="width:60%"> Request </td> <td colspan="2"> App visualization</td>
 </tr>
 <tr>
-<td>
+<td rowspan="2">
 
 ```
 {
@@ -28,7 +28,12 @@ Sample requests with app visualization:
 </td>
 </tr>
 <tr>
-<td style="width:60%">
+
+<td><img src="images/displayTextAndPIN_1_watch.png" width="200"></td>
+<td><img src="images/displayTextAndPIN_1_watch_pinentry.PNG" width="200"></td>
+</tr>
+<tr>
+<td style="width:60%" rowspan="2">
 
 ```
 {
@@ -51,11 +56,15 @@ Sample requests with app visualization:
 <img src="images/verificationCodeChoice_1.png" width="200">
 </td><td>
 <img src="images/verificationCodeChoice_2.png" width="200">
+
 </td>
 </tr>
-
 <tr>
-<td style="width:60%">
+<td><img src="images/verificationCodeChoice_1_watch.png" width="200"></td>
+<td><img src="images/displayTextAndPIN_1_watch_pinentry.PNG" width="200"></td>
+</tr>
+<tr>
+<td style="width:60%" rowspan="2">
 
 ```
 {
@@ -81,11 +90,15 @@ Sample requests with app visualization:
 <img src="images/confirmationMessage_1.png" width="200">
 </td><td>
 <img src="images/confirmationMessage_2.png" width="200">
+
 </td>
 </tr>
-
 <tr>
-<td style="width:60%">
+<td><img src="images/confirmationMessage_1_watch.PNG" width="200"></td>
+<td><img src="images/displayTextAndPIN_1_watch_pinentry.PNG" width="200"></td>
+</tr>
+<tr>
+<td style="width:60%" rowspan="2">
 
 ```
 {
@@ -114,5 +127,9 @@ Sample requests with app visualization:
 </td><td>
 <img src="images/confirmationMessageAndVerificationCodeChoice_2.png" width="200">
 </td>
+</tr>
+<tr>
+<td><img src="images/confirmationMessageAndVerificationCodeChoice_1_watch.png" width="200"></td>
+<td><img src="images/displayTextAndPIN_1_watch_pinentry.PNG" width="200"></td>
 </tr>
 </table>
