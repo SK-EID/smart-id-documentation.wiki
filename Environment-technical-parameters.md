@@ -41,7 +41,7 @@ We recommend [Implementing HTTPS pinning](https://github.com/SK-EID/smart-id-doc
 | Serial number (HEX) | Validity | Status | Download |
 |---|---|---|---|
 | 0D3E86BEA5BF360917F73F5B1C41F892| 2023.09.18 00:00.00 -<br>2024.10.14 23:59:59 | in use from 05.10.2023 |​ [DER](certificates/sid_demo_sk_ee_2023_DER.crt "Certificate in DER format"), [PEM](certificates/sid_demo_sk_ee_2023_PEM.crt "Certificate in PEM format") |
-| 04E258478BB307F9A286B1A75A5F9022| 2022.09.15 00:00.00 -<br>2023.10.17 23:59:59 | in use from 06.10.2022 |​ [DER](https://www.skidsolutions.eu/upload/files/sid_demo_sk_ee_2022_DER.cer "Certificate in DER format"), [PEM](https://www.skidsolutions.eu/upload/files/sid_demo_sk_ee_2022_PEM.crt "Certificate in PEM format") |
+| 04E258478BB307F9A286B1A75A5F9022| 2022.09.15 00:00.00 -<br>2023.10.17 23:59:59 | expired |​  |
 
 Smart-ID login buttons. Free to use! [Download](https://github.com/SK-EID/smart-id-documentation/raw/master/files/Smart-ID_login.zip)  
 
