@@ -9,7 +9,7 @@ Released: TBA
 
 ### Changed
 * Change texts regarding allowed minor age in ABIV registration
-* Make email field mandatory for all registration methods.
+* Make email field mandatory for all registration methods (except bank office).
 * Change "Incoming transaction" settings design.
 
 ### Fixed
