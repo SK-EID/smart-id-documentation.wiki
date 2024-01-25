@@ -1,14 +1,74 @@
 <div class="content-section">
 
+## Smart-ID App v24.0
+Released: TBA
+
+### Added
+* New design for display text focus and other transaction related modals.
+* Added adaptive icons for Android app
+
+### Changed
+* Change texts regarding allowed minor age in ABIV registration
+* Make email field mandatory for all registration methods.
+* Change "Incoming transaction" settings design.
+
+### Fixed
+* Update account status after key unlocks.
+* Handle exception when iOS watch connection fails
+* Fix cases where unlocked key status is not updated correctly.
+* Improve error handling in Registration Token view when app is in background and network disappears.
+* Badge is not cleared
+
+### Security
+* Updated 3rd party libraries
+
+## Smart-ID App v23.9
+Released: 15.12.2023
+
+### Added
+* Allow ID-card with EE in ABIV registration.
+* For Android 14+, the SCHEDULE_EXACT_ALARM permission is required to display account renewal notifications.
+
+### Fixed
+* Fix disappearing registration buttons on Chrome Beta version (120.0.6099.4).
+* Make pin pad touch presses more forgiving so users can tap more quickly. (Android)
+* Fix transaction/push not received after registration or error. (Android)
+* Poll transaction after confirming signature RP request. (Android)
+* Keep screen opened on Huawei devices in case of signature RP Requests. (Android)
+* Fix Android10 overlay and other MIUI specific permission to automatically open app when transaction arrives.
+* Fixed help menu and transaction scaling issues. Fixed modal scroll.
+
+### Security
+* Update 3rd party dependencies.
+* ABIV registration minimum supported sdk is now 24 (Android 7)
+
+## Smart-ID App v23.8 (iOS)
+Released: released with v23.9
+
+### Added
+* WatchOS 10 new design
+* Watch: Add haptic touch to pin pad view
+* Add animations to view changes
+
+### Fixed
+* Fix transaction/push not received after registration or error.
+* Improve loaders and error handling on Watch.
+* Watch: handle notifications when app is in foreground
+* Watch: make pin button sizes responsive
+* Improve view displaying from background to foreground.
+* Apple watch: Improve contentView animations
+* Show pin locked view with every logo tap.
+
 ## Smart-ID App v23.7 (iOS)
 Released: 19.09.2023
-Fixed
+
+### Fixed
 * New account does not receive trx before closing/re-opening
 * fixed MRZ reading
 * Prevent double notification sound. Remove notification sound option from menu.
 * Make pin pad touch presses more forgiving so users can tap more quickly.
 
-## Changed
+### Changed
 * Minimum requirement: Operating system iOS 13 or newer 
 
 ## Smart-ID App v23.6
