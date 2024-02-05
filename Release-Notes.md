@@ -1,7 +1,7 @@
 <div class="content-section">
 
 ## Smart-ID App v24.0
-Released: TBA
+Released: 05.02.2024
 
 ### Added
 * New design for display text focus and other transaction related modals.
