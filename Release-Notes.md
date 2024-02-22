@@ -1,5 +1,19 @@
 <div class="content-section">
 
+## Smart-ID App v24.1
+Released: TBA
+
+### Added
+* Display account TSE version(s) in app.
+
+### Changed
+* Start using TSE v11 with NQ accounts (android)
+
+### Fixed
+* Fix race condition which prevents showing transaction on iOS sometimes after pressing notification.
+* Fix for Samsung android 14 devices, black screen on registration.
+* Show displayText in registration transaction views (if present).
+
 ## Smart-ID App v24.0
 Released: 05.02.2024
 
