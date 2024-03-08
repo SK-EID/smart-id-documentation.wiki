@@ -58,6 +58,9 @@ DEMO relyingPartyUUID has no access to Smart-ID Basic accounts. If you would lik
 # Test accounts for automated testing
 
 ### Accounts
+> [!WARNING]  
+> Some of mock numbers have expired, ETA for renewing test data: 11.03.2024
+
 |  EndResult | Country | Document Number | Comment |
 |---|---|---|---|
 | OK | EE<br/>LT<br/>LV | PNOEE-50001029996-MOCK-Q<br />PNOLT-50001029996-MOCK-Q<br />PNOLV-020100-29990-MOCK-Q | Adult |
