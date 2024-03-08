@@ -58,7 +58,7 @@ DEMO relyingPartyUUID has no access to Smart-ID Basic accounts. If you would lik
 # Test accounts for automated testing
 
 ### Accounts
-> [!WARNING]  
+> [!NOTE]  
 > Account numbers with EndResult!=OK have changed on 08.03.2024
 
 |  EndResult | Country | Document Number | Comment |
