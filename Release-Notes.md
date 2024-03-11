@@ -1,7 +1,7 @@
 <div class="content-section">
 
 ## Smart-ID App v24.1
-Released: TBA
+Released: 11.03.2024
 
 ### Added
 * Display account TSE version(s) in app.
