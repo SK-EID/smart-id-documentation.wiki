@@ -43,10 +43,13 @@ Personal code from CN will be removed in stages, depends on registration method.
 |---|---|---|
 | Biometric | 2021-07-09 | 2022-05-17 |
 | Existing Smart-ID | 2021-07-09 | 2022-05-17 |
-| BankOffice | 2021-07-09 | 2022-05-17 |
+| BankOffice | 2021-07-09 | 2022-05-17* |
 | ID-Card | 2022-02-07 | TBD |
 | Mobile-ID | 2022-02-07 | TBD |
 | Banklink | 2022-02-07 | TBD |
+
+* Following this date, all Q-level accounts no longer feature a personal code in the Certificate Common Name (CN) attribute.
+NQ-level accounts CN attribute still includes personal code.
 
 ### Where can I find users date of birth?
 Birth of date is encoded into personal identity code. Latvian new personal identity code format is exception thow. 
@@ -63,8 +66,7 @@ Testing in DEMO environment is available with [test accounts](https://github.com
 | Mobile-ID | TBD | TBD
 | Banklink | TBD | TBD
 
-* The registration time for BankOffice may vary. The previous version of the API was terminated on the 4th of January 2022. Following this date, all Q-level accounts no longer feature a personal code in the Certificate Common Name (CN) attribute.
-NQ-level accounts CN attribute still includes personal code.
+* The registration time for BankOffice may vary. The previous version of the API was terminated on the 4th of January 2022. 
 
 ## Error handling
 ### How to handle error 471 (No suitable account of requested type found, but user has some other accounts)?
