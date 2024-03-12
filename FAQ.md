@@ -58,10 +58,13 @@ Testing in DEMO environment is available with [test accounts](https://github.com
 |---|---|---|
 | Biometric | 2021-07-09 | 2021-05-20
 | Existing Smart-ID | TBD | TBD 
-| BankOffice | TBD | TBD 
+| BankOffice | 2021-08-09 | 2022-01-04*
 | ID-Card | TBD | TBD 
 | Mobile-ID | TBD | TBD
 | Banklink | TBD | TBD
+
+* The registration time for BankOffice may vary. The previous version of the API was terminated on the 4th of January 2022. Following this date, all Q-level accounts no longer feature a personal code in the Certificate Common Name (CN) attribute.
+NQ-level accounts CN attribute still includes personal code.
 
 ## Error handling
 ### How to handle error 471 (No suitable account of requested type found, but user has some other accounts)?
