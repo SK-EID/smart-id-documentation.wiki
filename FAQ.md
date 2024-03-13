@@ -44,8 +44,8 @@ Personal code from CN will be removed in stages, depends on registration method.
 | Biometric | 2021-07-09 | 2022-05-17 |
 | Existing Smart-ID | 2021-07-09 | 2022-05-17 |
 | BankOffice | 2021-07-09 | 2022-05-17* |
-| ID-Card | 2022-02-07 | TBD |
-| Mobile-ID | 2022-02-07 | TBD |
+| ID-Card | 2022-02-07 | 2022-03-03 |
+| Mobile-ID | 2022-02-07 | 2022-03-03 |
 | Banklink | 2022-02-07 | TBD |
 
 * Following this date, all Q-level accounts no longer feature a personal code in the Certificate Common Name (CN) attribute.
