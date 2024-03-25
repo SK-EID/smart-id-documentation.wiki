@@ -390,17 +390,14 @@ cd /path/to/trusted_certificates_directory/
 wget https://c.sk.ee/EE-GovCA2018.pem.crt
 wget https://www.sk.ee/upload/files/EE_Certification_Centre_Root_CA.pem.crt
 wget https://c.sk.ee/esteid2018.pem.crt
-wget https://www.skidsolutions.eu/upload/files/ESTEID-SK_2015.pem.crt
 ...
 openssl x509 -addreject clientAuth -trustout -in EE-GovCA2018.pem.crt -out EE-GovCA2018_trusted.pem.crt
 openssl x509 -addreject clientAuth -trustout -in EE_Certification_Centre_Root_CA.pem.crt -out EE_Certification_Centre_Root_CA_trusted.pem.crt
 openssl x509 -addtrust clientAuth -trustout -in esteid2018.pem.crt -out esteid2018_trusted.pem.crt
-openssl x509 -addtrust clientAuth -trustout -in ESTEID-SK_2015.pem.crt -out ESTEID-SK_2015_trusted.pem.crt
 ...
 rm EE-GovCA2018.pem.crt
 rm EE_Certification_Centre_Root_CA.pem.crt
 rm esteid2018.pem.crt
-rm ESTEID-SK_2015.pem.crt
 ```
 
 Note that it is important to include the certificate of root CAs and
@@ -413,7 +410,6 @@ CA-s, which are sent to the client over the TLS handshake.
 ``` bash
 cd /path/to/client_request_CAs_directory/
 wget https://c.sk.ee/esteid2018.pem.crt
-wget https://www.skidsolutions.eu/upload/files/ESTEID-SK_2015.pem.crt
 openssl rehash /path/to/client_request_CAs_directory/
 ```
 
@@ -466,8 +462,6 @@ in the TLS-CCA authentication sessions.
 
 | Name of the CP                                           | Issuing CA     | OID value </br> (authentication certificate) |
 |:---------------------------------------------------------|:---------------|:---------------------------------------------|
-| CP for older ID-card                                     | ESTEID-SK 2015 | 1.3.6.1.4.1.10015.1.1                        |
-| CP for older Digi-ID and older Digi-ID of e-residents    | ESTEID-SK 2015 | 1.3.6.1.4.1.10015.1.2                        |
 | CP for newer ID-card of Estonian citizen                 | ESTEID2018     | 1.3.6.1.4.1.51361.1.1.1                      |
 | CP for newer ID-card of EU citizen                       | ESTEID2018     | 1.3.6.1.4.1.51361.1.1.2                      |
 | CP for newer Digi-ID                                     | ESTEID2018     | 1.3.6.1.4.1.51361.1.1.3                      |
