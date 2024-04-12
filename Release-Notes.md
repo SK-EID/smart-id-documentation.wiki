@@ -1,5 +1,28 @@
 <div class="content-section">
 
+## Smart-ID App v25.0
+Released: TBA
+
+### Added
+* Implement dark mode
+* Add link under help menu to service status page
+
+### Changed
+* Change Medicinos to Urbo bankas
+* Use numeric keyboard for MID OTP
+* Update Belgium support email
+
+### Fixed
+* Improve ABIV flows
+* Correctly show buttons related to active account in Help menu
+* Fixed VoiceOver of buttons with images
+* Limit the maximum font scale of the app
+* Fixed WebView accessibility scaling issues and bold text on Android and iOS
+* Other minor fixes
+
+### Security
+* Updated 3rd party libraries
+
 ## Smart-ID App v24.1
 Released: 11.03.2024
 
