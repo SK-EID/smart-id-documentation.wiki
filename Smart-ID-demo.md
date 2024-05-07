@@ -65,9 +65,17 @@ To see the Smart-ID in action and to actually use it to log into a website and g
 *   [https://smid.demo.sk.ee/](https://smid.demo.sk.ee/#login) Bank123 demo portal to demonstrate Smart-ID for online banking services
 *   [https://beta.dokobit.com/](https://beta.dokobit.com/login) Dokobit BETA to demonstrate Smart-ID usage for signing
 
+
 **Disclaimer**
 
 For demo purposes, some of the security features of the Smart-ID demo environment are not identical with the production environment. The Smart-ID demo environment is not intended to be used for security testing. 
+
+**Additional note**
+
+Smart-ID demo certificates are not automatically available for DEMO AIA OCSP - aia.demo.sk.ee
+* There is a special interface that enables uploading certificates with an option to set the status. The upload page is available at https://demo.sk.ee/upload_cert/.
+* Smart-ID demo certificates can be downloaded from https://sid.demo.sk.ee/portal/login
+* Additional info about DEMO OCSP https://github.com/SK-EID/ocsp/wiki/SK-OCSP-Demo-environment
 
 </div>
 
