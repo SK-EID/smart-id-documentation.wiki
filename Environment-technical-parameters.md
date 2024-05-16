@@ -63,7 +63,7 @@ DEMO relyingPartyUUID has no access to Smart-ID Basic accounts. If you would lik
 
 |  EndResult | Country | Document Number | Comment |
 |---|---|---|---|
-| OK | EE<br/>LT<br/>LV | PNOEE-50001029996-MOCK-Q<br />PNOLT-50001029996-MOCK-Q<br />PNOLV-020100-29990-MOCK-Q | Adult |
+| OK | EE<br/>LT<br/>LV<br/>BE | PNOEE-50001029996-MOCK-Q<br />PNOLT-50001029996-MOCK-Q<br />PNOLV-020100-29990-MOCK-Q<br/>PNOBE-00010299944-MOCK-Q | Adult |
 | OK | EE<br/>LT<br/>LV | PNOEE-30303039914-MOCK-Q<br />PNOLT-30303039914-MOCK-Q<br />PNOLV-030303-10012-MOCK-Q | |
 | OK | EE<br/>LT<br/>LV | PNOEE-30303039816-MOCK-Q<br />PNOLT-30303039816-MOCK-Q<br /> PNOLV-030303-10215-MOCK-Q| User has other active account|
 | OK | EE<br>LT<br/>LV | PNOEE-50701019992-MOCK-Q<br />PNOLT-50701019992-MOCK-Q<br />PNOLV-010107-20007-MOCK-Q<br />PNOLV-329999-88807-MOCK-Q | User age is under 18 (01.01.2007) |
