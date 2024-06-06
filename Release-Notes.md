@@ -1,6 +1,6 @@
 <div class="content-section">
 
-## Smart-ID App v25.0
+## Smart-ID App v25.2
 Released: TBA
 
 ### Added
@@ -11,13 +11,17 @@ Released: TBA
 * Change Medicinos to Urbo bankas
 * Use numeric keyboard for MID OTP
 * Update Belgium support email
+* Update iOS LIB 21.4.52
 
 ### Fixed
 * Improve ABIV flows
+* Improve INVALID_DEVICE error handling.
 * Correctly show buttons related to active account in Help menu
 * Fixed VoiceOver of buttons with images
 * Limit the maximum font scale of the app
 * Fixed WebView accessibility scaling issues and bold text on Android and iOS
+* Maintain pinpad size when scaling text.
+* Android Talkback: Read personal code as digits.
 * Other minor fixes
 
 ### Security
