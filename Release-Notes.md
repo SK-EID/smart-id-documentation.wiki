@@ -1,7 +1,7 @@
 <div class="content-section">
 
 ## Smart-ID App v25.2
-Released: TBA
+Released: 11.06.2024
 
 ### Added
 * Implement dark mode
