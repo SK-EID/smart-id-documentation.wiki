@@ -1,5 +1,11 @@
 <div class="content-section">
 
+## Smart-ID App v25.2.298
+Released: TBA
+
+### Changed
+* Start using TSE v11 with NQ accounts (iOS)
+
 ## Smart-ID App v25.2
 Released: 11.06.2024
 
