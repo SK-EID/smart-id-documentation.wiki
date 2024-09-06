@@ -63,6 +63,8 @@ DEMO relyingPartyUUID has no access to Smart-ID Basic accounts. If you would lik
 
 |  EndResult | Country | Document Number | Comment |
 |---|---|---|---|
+| OK | EE<br/>LT<br/>LV<br/>BE | PNOEE-50609019996-MOCK-Q<br />PNOLT-50609019996-MOCK-Q<br />PNOLV-010906-29990-MOCK-Q<br/>PNOBE-06090199964-MOCK-Q | New EID16 Certificate profile|
+| OK | LT<br/>LV | PNOLT-50609019985-MOCK-NQ<br />PNOLV-010906-29982-MOCK-NQ | New NQSK16 Certificate profile|
 | OK | EE<br/>LT<br/>LV<br/>BE | PNOEE-50001029996-MOCK-Q<br />PNOLT-50001029996-MOCK-Q<br />PNOLV-020100-29990-MOCK-Q<br/>PNOBE-00010299944-MOCK-Q | Adult |
 | OK | EE<br/>LT<br/>LV | PNOEE-30303039914-MOCK-Q<br />PNOLT-30303039914-MOCK-Q<br />PNOLV-030303-10012-MOCK-Q | |
 | OK | EE<br/>LT<br/>LV | PNOEE-30303039816-MOCK-Q<br />PNOLT-30303039816-MOCK-Q<br /> PNOLV-030303-10215-MOCK-Q| User has other active account|
