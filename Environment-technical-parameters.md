@@ -59,15 +59,15 @@ DEMO relyingPartyUUID has no access to Smart-ID Basic accounts. If you would lik
 
 ### Accounts
 > [!NOTE]  
-> Account numbers with EndResult!=OK have changed on 08.03.2024
+> Account numbers with EndResult!=OK have changed on 23.09.2024
 
 |  EndResult | Country | Document Number | Comment |
 |---|---|---|---|
 | OK | EE<br/>LT<br/>LV<br/>BE | PNOEE-50609019996-MOCK-Q<br />PNOLT-50609019996-MOCK-Q<br />PNOLV-010906-29990-MOCK-Q<br/>PNOBE-06090199964-MOCK-Q | New EID16 Certificate profile|
 | OK | LT<br/>LV | PNOLT-50609019985-MOCK-NQ<br />PNOLV-010906-29982-MOCK-NQ | New NQSK16 Certificate profile|
 | OK | EE<br/>LT<br/>LV<br/>BE | PNOEE-50001029996-MOCK-Q<br />PNOLT-50001029996-MOCK-Q<br />PNOLV-020100-29990-MOCK-Q<br/>PNOBE-00010299944-MOCK-Q | Adult |
-| OK | EE<br/>LT<br/>LV | PNOEE-30303039914-MOCK-Q<br />PNOLT-30303039914-MOCK-Q<br />PNOLV-030303-10012-MOCK-Q | |
-| OK | EE<br/>LT<br/>LV | PNOEE-30303039816-MOCK-Q<br />PNOLT-30303039816-MOCK-Q<br /> PNOLV-030303-10215-MOCK-Q| User has other active account|
+| OK | EE<br/> | PNOEE-30303039914-MOCK-Q<br /> | |
+| OK | EE<br/>LV | PNOEE-30303039816-MOCK-Q<br />PNOLV-030303-10215-MOCK-Q| User has other active account|
 | OK | EE<br>LT<br/>LV | PNOEE-50701019992-MOCK-Q<br />PNOLT-50701019992-MOCK-Q<br />PNOLV-010107-20007-MOCK-Q<br />PNOLV-329999-88807-MOCK-Q | User age is under 18 (01.01.2007) |
 | OK | EE<br/>LT<br/>LV | PNOEE-30303039903-MOCK-Q<br />PNOLT-30303039903-MOCK-Q<br />PNOLV-030303-10004-MOCK-Q | No numbers in names|
 | OK | EE<br/>LT<br/>LV | PNOEE-40404049996-MOCK-Q<br />PNOLT-40404049996-MOCK-Q<br />PNOLV-040404-19999-MOCK-Q | |
