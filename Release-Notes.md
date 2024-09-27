@@ -1,5 +1,24 @@
 <div class="content-section">
 
+## Smart-ID App v26.1
+Released: TBA
+
+### Added
+* Support for RP API v3 dynamic flows (Scan QR code button on home screen). Available for Belgium RP's
+
+### Changed
+* Improve home screen notifications.
+* Integrate Service LIB 22.0
+
+### Fixed
+* Set splash screen to be dependent on system mode.
+* Countdown timer shows wrong unlocking time on home view
+* OCR data capture (picture) too fast
+
+### Security
+* Updated 3rd party libraries, inc ReadID M105 Android, M104 iOS
+
+
 ## Smart-ID App v25.2.298
 Released: 02.07.2024
 
