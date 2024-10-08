@@ -4,10 +4,11 @@ https://github.com/SK-EID/smart-id-documentation#226-rp-api-endpoint-authenticat
 ### rp-api<span></span>.smart-id.com certificates
 | Serial number (HEX) | Validity | Status | Download |
 |---|---|---|---|
+| 0E20714E18D8C3BEE183CC07F74EA14E | 2024.09.18 00:00.00 -<br>2025.10.20 23:59:59 | in use from 10.10.2024 |​ [DER](certificates/rp-api_smart-id_com_2024_DER.crt "Certificate in DER format"), [PEM](certificates/rp-api_smart-id_com_2024_PEM.crt "Certificate in PEM format") |
 | 0DBC12F684D97E77F23969C80B4145CF | 2023.09.14 00:00.00 -<br>2024.10.15 23:59:59 | in use from 12.10.2023 |​ [DER](certificates/rp-api_smart-id_com_2023_DER.crt "Certificate in DER format"), [PEM](certificates/rp-api_smart-id_com_2023_PEM.crt "Certificate in PEM format") |
-| 01C9AC8D49A632F7FC247F13CBE0C5DB | 2022.09.14 00:00.00 -<br>2023.10.15 23:59:59 | expired |​  |
-| 013644207E9C2392EF55C92EBA5045F4 | 2021.09.14 00:00.00 -<br>2022.10.15 23:59:59 | expired |​  |
-| 03A7DE185B1B72ECF7C98A29DF4DFAC7 | 2019.11.01 00:00.00 -<br>2021.11.05 12:00:00 | expired |​  |
+
+>[!IMPORTANT]
+>New certificate is issued by new intermediate certificate (DigiCert Global G2 TLS RSA SHA256 2020 CA1), which itself is issued by new root (DigiCert Global Root G2) certificate. Certificates are found [here](https://www.digicert.com/kb/digicert-root-certificates.htm).
 
 ### Smart-ID-Java-Client
  
