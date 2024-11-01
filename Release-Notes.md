@@ -1,7 +1,34 @@
 <div class="content-section">
 
-## Smart-ID App v26.1
+## Smart-ID App v27.0
 Released: TBA
+
+### Changed
+* Possibility to upgrade accounts for using TSE 11.5 
+* Update android minSdk to 23 (Android 6.0).
+* Implement new phone input and country select.
+* Change QR screen to always dark mode.
+* Remove phone numbers from help menu.
+
+### Fixed
+* Fix choose country and country list visuals on zoomed in screens.
+* Fix help button and pin locked error.
+* Fix home screen notifications toggle logic.
+* Fix text "Can't remember code" text alignment when font size is increased.
+* Set correct camera notice font size.
+* Prevent QR code scanning if camera is not yet shown.
+* Fix flickering line between webview and native screen.
+
+### Added
+* Add FAQ link to QR code scanning view.
+* Add new fields to ROB API.
+
+### Security
+* Updated 3rd party libraries, inc ReadID M108
+
+
+## Smart-ID App v26.1
+Released: 01.10.2024
 
 ### Added
 * Support for RP API v3 dynamic flows (Scan QR code button on home screen). Available for Belgium RP's
