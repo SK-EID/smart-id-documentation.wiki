@@ -59,13 +59,12 @@ DEMO relyingPartyUUID has no access to Smart-ID Basic accounts. If you would lik
 
 ### Accounts
 > [!NOTE]  
-> Account numbers with EndResult!=OK have changed on 16.10.2024 (New CA chains!)
+> Account numbers with EndResult!=OK have changed on 05.11.2024 (New CA chains!)
 
 |  EndResult | Country | Document Number | Comment |
 |---|---|---|---|
 | OK | EE<br/>LT<br/>LV<br/>BE | PNOEE-40504040001-MOCK-Q<br />PNOLT-40504040001-MOCK-Q<br />PNOLV-050404-10008-MOCK-Q<br/>PNOBE-05040400032-MOCK-Q | Issued using:<br />**TEST of SK ID Solutions EID-Q 2024E**|
 | OK | LT<br/>LV | PNOLT-40504049999-MOCK-NQ<br />PNOLV-050404-19993-MOCK-NQ | Issued using:<br />**TEST of SK ID Solutions EID-NQ 2021E**|
-| OK | EE<br/>LT<br/>LV<br/>BE | PNOEE-50609019996-MOCK-Q<br />PNOLT-50609019996-MOCK-Q<br />PNOLV-010906-29990-MOCK-Q<br/>PNOBE-06090199964-MOCK-Q | New EID16 Certificate profile|
 | OK | LT<br/>LV | PNOLT-50609019985-MOCK-NQ<br />PNOLV-010906-29982-MOCK-NQ | New NQSK16 Certificate profile|
 | OK | EE<br/>LT<br/>LV<br/>BE | PNOEE-50001029996-MOCK-Q<br />PNOLT-50001029996-MOCK-Q<br />PNOLV-020100-29990-MOCK-Q<br/>PNOBE-00010299944-MOCK-Q | Adult |
 | OK | EE<br/>LT<br/>LV | PNOEE-30303039914-MOCK-Q<br />PNOLT-30303039914-MOCK-Q<br />PNOLV-030303-10012-MOCK-Q | |
