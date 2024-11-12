@@ -19,7 +19,8 @@ We recommend [Implementing HTTPS pinning](https://github.com/SK-EID/smart-id-doc
 
 | DNS name | IP addresses |
 |---|---|
-| rp-api.smart-id.com | 62.65.42.57<br />195.13.185.55<br />81.16.238.22|
+| rp-api.smart-id.com | 62.65.42.57 (deprecated on 09.12.2024)|
+| rp-api.smart-id.com | 195.13.185.55<br />81.16.238.22 <br />91.223.243.57|
 
 * Add Smart-ID to your e-service! [Order now!](https://sk.ee/en/services/smart-id/)  
 * [Contact](https://github.com/SK-EID/smart-id-documentation/wiki/Contact)
