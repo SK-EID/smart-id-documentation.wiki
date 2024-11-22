@@ -1,16 +1,24 @@
 <div class="content-section">
 
-## Smart-ID App v27.0
+## Smart-ID App v27.1
 Released: TBA
 
 ### Changed
 * Possibility to upgrade accounts for using TSE 11.5 
 * Update android minSdk to 23 (Android 6.0).
+* ABIV registration minimum iOS version is set to iOS14
 * Implement new phone input and country select.
 * Change QR screen to always dark mode.
 * Remove phone numbers from help menu.
+* Allow skipping tutorial view final slide
 
 ### Fixed
+* Fix Android landscape mode on tablets.
+* Fix modal semantics when only 1 action button is displayed in footer.
+* Fix status bar color is wrong when light theme is active, QR scanner is active and transaction is opened
+* Fix white stripe on unregistered account home screen on Android
+* Fix race condition in SID2SID same device flow that prevents account registration.
+* Fix home screen notifications top overflow when collapsed.
 * Fix choose country and country list visuals on zoomed in screens.
 * Fix help button and pin locked error.
 * Fix home screen notifications toggle logic.
@@ -22,6 +30,7 @@ Released: TBA
 ### Added
 * Add FAQ link to QR code scanning view.
 * Add new fields to ROB API.
+* Add FAQ link for _Account usage limited_ message
 
 ### Security
 * Updated 3rd party libraries, inc ReadID M108
