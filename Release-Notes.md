@@ -1,7 +1,7 @@
 <div class="content-section">
 
 ## Smart-ID App v27.1
-Released: TBA
+Released: 22.11.2024
 
 ### Changed
 * Possibility to upgrade accounts for using TSE 11.5 
