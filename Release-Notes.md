@@ -1,5 +1,40 @@
 <div class="content-section">
 
+## Smart-ID App v28.0
+Released: TBA
+
+### Changed
+* Minimum Android version for ABIV registration is now SDK 26 (Android 8.0)
+* Minimum supported iOS version is now iOS 14
+* iOS service lib 22.1
+* Android service lib 22.1.
+
+### Fixed
+* Fix Android navigation bar scrims and webview insets when screen is rotated.
+* Fix ReadID Android NFC crash in release app.
+* Fix blank webview on Android 10.
+* Fix app rating loader.
+* Update flutter to 3.27.2 to fix iOS 18.2 unresponsive webview.
+* Fiz MRZ view wrong background color.
+* Improve soft keyboard behavior on Android.
+* Improved behavior when account is deleted in portal while app is open.
+* Fix loader blinking in iOS.
+* Correctly show client too old error when push arrives at Android.
+* Increase pinpad buttons semantics container size.
+* Show open settings instead of allow notifications.
+* Abiv INVALID_COUNTRY_CODE improvements
+* Reset ABIV registration when startSession fails with error
+* Terminate registration when ROB api responds with ACCESS_TOKEN_INACTIVE
+
+### Added
+* Implement UABIV eIDAS flow for Belgium. (For testing only)
+* Add LV ID-Card restriction message for minors
+* Inform users about apple watch.
+* Add support for targetSdk 35. Support edge-to-edge screens on Android 10+.
+
+### Security
+* Updated 3rd party libraries, inc ReadID M110
+
 ## Smart-ID App v27.1
 Released: 22.11.2024
 
