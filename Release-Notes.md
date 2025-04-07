@@ -1,6 +1,6 @@
 <div class="content-section">
 
-## Smart-ID App v28.0
+## Smart-ID App v28.1
 Released: TBA
 
 ### Changed
@@ -25,6 +25,10 @@ Released: TBA
 * Abiv INVALID_COUNTRY_CODE improvements
 * Reset ABIV registration when startSession fails with error
 * Terminate registration when ROB api responds with ACCESS_TOKEN_INACTIVE
+* Fix menu insets.
+* Fix critical error handling.
+* Fix turorial modal on older safari versions (15.5).
+* Fix Pin code entry speed during registration.
 
 ### Added
 * Implement UABIV eIDAS flow for Belgium. (For testing only)
@@ -33,7 +37,7 @@ Released: TBA
 * Add support for targetSdk 35. Support edge-to-edge screens on Android 10+.
 
 ### Security
-* Updated 3rd party libraries, inc ReadID M110
+* Updated 3rd party libraries, inc ReadID M113
 
 ## Smart-ID App v27.1
 Released: 22.11.2024
