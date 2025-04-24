@@ -31,7 +31,6 @@ Released: TBA
 * Fix Pin code entry speed during registration.
 
 ### Added
-* Implement UABIV eIDAS flow for Belgium. (For testing only)
 * Add LV ID-Card restriction message for minors
 * Inform users about apple watch.
 * Add support for targetSdk 35. Support edge-to-edge screens on Android 10+.
