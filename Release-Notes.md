@@ -1,7 +1,7 @@
 <div class="content-section">
 
 ## Smart-ID App v28.1
-Released: TBA
+Released: 25.04.2025
 
 ### Changed
 * Minimum Android version for ABIV registration is now SDK 26 (Android 8.0)
