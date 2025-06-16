@@ -1,5 +1,41 @@
 <div class="content-section">
 
+## Smart-ID App v29.2
+Released: 2025-06-19
+
+### Changed
+* Allow QR scanning only from app
+* Android service lib 24.3
+* iOS service lib 24.0
+
+### Fixed
+* Fix translations.
+* Voice control transaction item numbers are missing
+* Fallback to UTC timezone when failing to resolve actual timezone. Prevents app crash.
+* Fix background push handling.
+* Change button label "Learn more" to dynamic.
+* Improve home screen content fit on small screens and large font sizes.
+* Add translations for ROB document not valid error.
+* Remove numbers from how-to-use translations.
+* Fix tutorial last slide content not scrollable.
+* Fix pin pad slow entering
+* Improve Home screen notification accessibility.
+* Fix how screen readers handle toggle and radio buttons in settings menu.
+* Fix how screen readers read out person name in home view and confirm certificates view.
+* Hide background page from screenreader when modal is displayed.
+* Read generated PIN codes (and similar numbers) as digits.
+* Fix account status notifications.
+* Improve app texts
+
+### Added
+* Integrate Service lib 24 and device link flows. (RP API v3.1)
+* Add Artea bank logo and visuals.
+* Add timer to token waiting view in minor registration.
+
+### Security
+* Updated 3rd party libraries, inc ReadID M114
+
+
 ## Smart-ID App v28.1
 Released: 25.04.2025
 
