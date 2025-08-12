@@ -1,5 +1,19 @@
 <div class="content-section">
 
+## Smart-ID App v29.3
+Released: TBA
+
+### Fixed
+* App Usage broken with iOS 26 beta
+* Fix wrong theme after device link transaction.
+* Allow SID Android app to start without push messaging service (GrapheneOS)
+* Fix hybrid menu buttons not closing the menu when pressed.
+* Confirm code button appears during transition.
+
+### Changed
+* Integrate Android service lib 24.4
+* Integrate iOS service Lib 24.1
+
 ## Smart-ID App v29.2
 Released: 2025-06-19
 
