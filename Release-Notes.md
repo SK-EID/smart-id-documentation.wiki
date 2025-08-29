@@ -1,7 +1,7 @@
 <div class="content-section">
 
 ## Smart-ID App v29.3
-Released: TBA
+Released: 2025-08-25
 
 ### Fixed
 * App Usage broken with iOS 26 beta
