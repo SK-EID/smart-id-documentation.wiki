@@ -60,16 +60,16 @@ DEMO relyingPartyUUID has no access to Smart-ID Basic accounts. If you would lik
 
 ### Accounts
 > [!NOTE]  
-> Account numbers with EndResult!=OK have changed on 05.11.2024 (New CA chains!)
+> Account numbers with EndResult!=OK have changed on 19.09.2025
 
 |  EndResult | Country | Document Number | Comment |
 |---|---|---|---|
-| OK | EE<br/>LT<br/>LV<br/>BE | PNOEE-40504040001-DEMO-Q<br/>PNOLT-40504040001-MOCK-Q<br/>PNOLV-050405-10009-DEMO-Q<br/>PNOBE-05040400032-DEMO-Q | Issued using:<br />**TEST of SK ID Solutions EID-Q 2024E**|
+| OK | EE<br/>LT<br/>LV<br/>LV<br/>BE | PNOEE-40504040001-DEMO-Q<br/>PNOLT-40504040001-MOCK-Q<br/>PNOLV-050405-10009-DEMO-Q<br/>[PNOLV-320000-10003-MOCK-Q](https://www.pmlp.gov.lv/en/change-personal-identity-number)<br/>PNOBE-05040400032-DEMO-Q | Issued using:<br />**TEST of SK ID Solutions EID-Q 2024E**|
 | OK | LT<br/>LV | PNOLT-40504049999-MOCK-NQ<br/>PNOLV-050404-19993-DEMO-NQ | Issued using:<br />**TEST of SK ID Solutions EID-NQ 2021E**|
 | OK | EE<br/>LT<br/>LV<br/>BE | PNOEE-50001029996-DEMO-Q<br/>PNOLT-50001029996-MOCK-Q<br/>PNOLV-020100-29990-MOCK-Q<br/>PNOBE-00010299944-MOCK-Q | Adult |
 | OK | LT | PNOLT-30303039914-MOCK-Q | |
 | OK | EE<br/>LT<br/>LV<br/>BE | PNOEE-39901012239-MOCK-Q<br />PNOLT-39901012239-DEMO-Q<br/>PNOLV-030303-10215-MOCK-Q<br/>PNOBE-99010199987-DEMO-Q | User has other active account|
-| OK | EE<br>LT<br/>LV | PNOEE-61101012257-MOCK-Q<br />PNOLT-61101012257-MOCK-Q<br/>PNOLV-010111-23474-DEMD-Q | User age is under 18 (01.01.2011) |
+| OK | EE<br>LT<br/>LV | PNOEE-61101012257-MOCK-Q<br />PNOLT-61101012257-MOCK-Q<br/>PNOLV-010111-23474-DEMD-Q<br/>PNOLV-320000-00032-MOCK-Q | User age is under 18 (01.01.2011) |
 | OK | LV | PNOLV-030303-10004-MOCK-Q | No numbers in names|
 | OK | LV | PNOLV-040404-19999-MOCK-Q | |
 | OK | LV | PNOLV-040404-19980-MOCK-Q | |
