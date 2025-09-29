@@ -41,7 +41,7 @@ We recommend [Implementing HTTPS pinning](https://github.com/SK-EID/smart-id-doc
 ### sid.demo.sk.ee certificates
 | Serial number (HEX) | Validity | Status | Download |
 |---|---|---|---|
-| 0386376F9FA217F3C0FC9A20FD874C89 | 2025.09.29 03:00.00 -<br>2026.10.11 02:29:59 | in use from 01.10.2025 |​ [DER](certificates/2025_sid_demo_sk_ee_DER.cer "Certificate in DER format"), [PEM](certificates/2025_sid_demo_sk_ee_PEM.crt "Certificate in PEM format") |
+| 0386376F9FA217F3C0FC9A20FD874C89 | 2025.09.29 03:00.00 -<br>2026.10.11 02:29:59 | in use from 01.10.2025 |​ [DER](https://c.sk.ee/2025_sid_demo_sk_ee_DER.cer "Certificate in DER format"), [PEM](https://c.sk.ee/2025_sid_demo_sk_ee_PEM.crt "Certificate in PEM format") |
 | 07FFF49BD963A210A7F0B079283704D6 | 2024.10.03 00:00.00 -<br>2025.10.15 23:59:59 | in use from 03.10.2024 |​ [DER](certificates/sid_demo_sk_ee_2024_DER.crt "Certificate in DER format"), [PEM](certificates/sid_demo_sk_ee_2024_PEM.crt "Certificate in PEM format") |
 | 0D3E86BEA5BF360917F73F5B1C41F892| 2023.09.18 00:00.00 -<br>2024.10.14 23:59:59 | Not in use |​  |
 
