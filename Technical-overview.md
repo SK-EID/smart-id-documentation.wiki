@@ -132,7 +132,7 @@ Registration service has many flavours and versions, for example, depending on w
 
 The high-level overview to the simplified context of the Smart-ID solution is given in the Figure 1.
 
-![Figure 1: Simplified Smart-ID context diagram](https://github.com/SK-EID/smart-id-documentation/blob/master/images/smart-id-system-context.png) _Figure 1: Simplified Smart-ID context diagram_
+![Figure 1: Simplified Smart-ID context diagram](https://github.com/SK-EID/smart-id-documentation/blob/api-v2/images/smart-id-system-context.png) _Figure 1: Simplified Smart-ID context diagram_
 
 ### Smart-ID solution components
 
